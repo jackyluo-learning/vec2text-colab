@@ -1,0 +1,4402 @@
+[
+  {
+    "text": "What’s the difference between buying a home and investing in real estate?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I start investing in real estate with limited funds?",
+    "cluster": 13
+  },
+  {
+    "text": "What key real estate terms should I know (e.g., equity, amortization)?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I determine if I’m ready to buy a home?",
+    "cluster": 13
+  },
+  {
+    "text": "What are the pros and cons of renting vs. buying?",
+    "cluster": 10
+  },
+  {
+    "text": "How does the real estate market cycle work?",
+    "cluster": 13
+  },
+  {
+    "text": "What is equity, and how do I build it?",
+    "cluster": 15
+  },
+  {
+    "text": "What is a mortgage, and how does it work?",
+    "cluster": 2
+  },
+  {
+    "text": "Why is location critical in real estate?",
+    "cluster": 11
+  },
+  {
+    "text": "What are closing costs, and who typically pays them?",
+    "cluster": 14
+  },
+  {
+    "text": "What types of mortgages are available (e.g., conventional, FHA, VA)?",
+    "cluster": 13
+  },
+  {
+    "text": "How much down payment is required for a home?",
+    "cluster": 2
+  },
+  {
+    "text": "How does my credit score impact my mortgage rate?",
+    "cluster": 2
+  },
+  {
+    "text": "What is mortgage pre-approval, and how do I get it?",
+    "cluster": 2
+  },
+  {
+    "text": "What is PMI, and when is it required?",
+    "cluster": 2
+  },
+  {
+    "text": "Fixed-rate vs. adjustable-rate mortgages: Which is better?",
+    "cluster": 2
+  },
+  {
+    "text": "Can I buy a home with bad credit?",
+    "cluster": 2
+  },
+  {
+    "text": "What is a jumbo loan?",
+    "cluster": 2
+  },
+  {
+    "text": "What are mortgage points, and should I buy them?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I calculate my debt-to-income ratio?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I choose the right neighborhood?",
+    "cluster": 11
+  },
+  {
+    "text": "What should I look for during a home tour?",
+    "cluster": 0
+  },
+  {
+    "text": "How important are school districts for resale value?",
+    "cluster": 0
+  },
+  {
+    "text": "What are red flags in a property listing?",
+    "cluster": 8
+  },
+  {
+    "text": "Should I buy a new construction or existing home?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I assess potential rental income for an investment?",
+    "cluster": 10
+  },
+  {
+    "text": "What is a multi-family property, and is it a good investment?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I compare similar properties?",
+    "cluster": 8
+  },
+  {
+    "text": "What is a home warranty, and is it worth it?",
+    "cluster": 4
+  },
+  {
+    "text": "What is the 1% rule in real estate investing?",
+    "cluster": 13
+  },
+  {
+    "text": "What contingencies should be in a purchase contract?",
+    "cluster": 9
+  },
+  {
+    "text": "What is title insurance, and do I need it?",
+    "cluster": 6
+  },
+  {
+    "text": "What disclosures are sellers legally required to make?",
+    "cluster": 9
+  },
+  {
+    "text": "What happens during the closing process?",
+    "cluster": 14
+  },
+  {
+    "text": "How do zoning laws affect property use?",
+    "cluster": 11
+  },
+  {
+    "text": "What does a home inspection cover?",
+    "cluster": 11
+  },
+  {
+    "text": "Can I back out of a contract after signing?",
+    "cluster": 14
+  },
+  {
+    "text": "What is earnest money, and how much is typical?",
+    "cluster": 2
+  },
+  {
+    "text": "What are HOA fees, and what rules might apply?",
+    "cluster": 1
+  },
+  {
+    "text": "What is a quitclaim deed?",
+    "cluster": 14
+  },
+  {
+    "text": "What is the BRRRR (Buy, Rehab, Rent, Refinance, Repeat) method?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I calculate ROI on a rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "What is cash flow, and how do I ensure it’s positive?",
+    "cluster": 2
+  },
+  {
+    "text": "Should I invest in residential or commercial properties?",
+    "cluster": 13
+  },
+  {
+    "text": "What is house hacking\"?\"",
+    "cluster": 11
+  },
+  {
+    "text": "How do I evaluate a fixer-upper?",
+    "cluster": 4
+  },
+  {
+    "text": "What are the pros and cons of short-term vs. long-term rentals?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I find off-market properties?",
+    "cluster": 8
+  },
+  {
+    "text": "What is a REIT, and should I invest in one?",
+    "cluster": 0
+  },
+  {
+    "text": "How can I use leverage effectively in real estate?",
+    "cluster": 15
+  },
+  {
+    "text": "What are the biggest risks in real estate investing?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I handle rental vacancies?",
+    "cluster": 10
+  },
+  {
+    "text": "What if the property value declines after purchase?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I deal with problem tenants?",
+    "cluster": 7
+  },
+  {
+    "text": "What unexpected costs should I budget for?",
+    "cluster": 4
+  },
+  {
+    "text": "How does inflation impact real estate?",
+    "cluster": 13
+  },
+  {
+    "text": "What insurance is needed for a rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "What liability risks do landlords face?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I prepare for an economic downturn?",
+    "cluster": 0
+  },
+  {
+    "text": "What are the risks of flipping houses?",
+    "cluster": 12
+  },
+  {
+    "text": "What tax deductions are available to homeowners?",
+    "cluster": 1
+  },
+  {
+    "text": "How does depreciation work for rental properties?",
+    "cluster": 1
+  },
+  {
+    "text": "What is a 1031 exchange?",
+    "cluster": 1
+  },
+  {
+    "text": "How are capital gains taxed on real estate sales?",
+    "cluster": 1
+  },
+  {
+    "text": "Can I deduct home office expenses?",
+    "cluster": 1
+  },
+  {
+    "text": "How is property tax calculated?",
+    "cluster": 1
+  },
+  {
+    "text": "How does renting a property affect my taxes?",
+    "cluster": 10
+  },
+  {
+    "text": "What is the mortgage interest deduction?",
+    "cluster": 1
+  },
+  {
+    "text": "Are there tax benefits for first-time homebuyers?",
+    "cluster": 1
+  },
+  {
+    "text": "How should I organize records for tax purposes?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I choose a trustworthy real estate agent?",
+    "cluster": 13
+  },
+  {
+    "text": "What does a buyer’s agent do?",
+    "cluster": 9
+  },
+  {
+    "text": "How are real estate agents compensated?",
+    "cluster": 1
+  },
+  {
+    "text": "Do I need a real estate attorney?",
+    "cluster": 6
+  },
+  {
+    "text": "What does a home inspector check?",
+    "cluster": 11
+  },
+  {
+    "text": "Should I hire a property management company?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I vet contractors for renovations?",
+    "cluster": 5
+  },
+  {
+    "text": "What role does a title company play?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I find a reliable mortgage broker?",
+    "cluster": 13
+  },
+  {
+    "text": "What questions should I ask my agent before hiring them?",
+    "cluster": 5
+  },
+  {
+    "text": "How much should I budget for annual maintenance?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I handle emergency repairs?",
+    "cluster": 4
+  },
+  {
+    "text": "What routine maintenance does a property need?",
+    "cluster": 4
+  },
+  {
+    "text": "Should I self-manage or hire a property manager?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I screen potential tenants effectively?",
+    "cluster": 7
+  },
+  {
+    "text": "What clauses are essential in a lease agreement?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I resolve tenant disputes?",
+    "cluster": 7
+  },
+  {
+    "text": "What are the eviction laws in my state?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I budget for capital expenditures (e.g., roof replacement)?",
+    "cluster": 4
+  },
+  {
+    "text": "What are common issues in older homes?",
+    "cluster": 11
+  },
+  {
+    "text": "When should I sell an investment property?",
+    "cluster": 13
+  },
+  {
+    "text": "How does a 1031 exchange defer taxes?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I refinance to access equity?",
+    "cluster": 2
+  },
+  {
+    "text": "What are the tax implications of selling a property?",
+    "cluster": 1
+  },
+  {
+    "text": "How can I scale my real estate portfolio?",
+    "cluster": 13
+  },
+  {
+    "text": "What is a turnkey property?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I diversify my real estate investments?",
+    "cluster": 13
+  },
+  {
+    "text": "What are the benefits of holding vs. selling?",
+    "cluster": 9
+  },
+  {
+    "text": "How can I reinvest profits from one property into another?",
+    "cluster": 1
+  },
+  {
+    "text": "What is a reverse mortgage, and is it a good option?",
+    "cluster": 12
+  },
+  {
+    "text": "What is real estate investing, and how does it work?",
+    "cluster": 13
+  },
+  {
+    "text": "What are the different types of real estate investments?",
+    "cluster": 13
+  },
+  {
+    "text": "What’s the best type of real estate investment for a beginner?",
+    "cluster": 13
+  },
+  {
+    "text": "How much money do I need to start investing in real estate?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I buy a property with cash or finance it?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I determine if a property is a good investment?",
+    "cluster": 13
+  },
+  {
+    "text": "What are the biggest risks in real estate investing?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I know if real estate investing is right for me?",
+    "cluster": 13
+  },
+  {
+    "text": "How long does it take to make money in real estate?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I invest in residential or commercial properties?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I find the best real estate markets for investment?",
+    "cluster": 13
+  },
+  {
+    "text": "What are the key indicators of a strong real estate market?",
+    "cluster": 13
+  },
+  {
+    "text": "What is a real estate cycle, and how does it affect investing?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I analyze a neighborhood before investing?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I calculate the return on investment (ROI) for a property?",
+    "cluster": 1
+  },
+  {
+    "text": "What is cash flow, and why is it important?",
+    "cluster": 2
+  },
+  {
+    "text": "How can I predict property appreciation in a specific market?",
+    "cluster": 8
+  },
+  {
+    "text": "What is the 1% rule in real estate investing?",
+    "cluster": 13
+  },
+  {
+    "text": "What is the cap rate, and how do I calculate it?",
+    "cluster": 2
+  },
+  {
+    "text": "What is forced appreciation, and how does it work?",
+    "cluster": 2
+  },
+  {
+    "text": "What are the different ways to finance a real estate investment?",
+    "cluster": 13
+  },
+  {
+    "text": "How does getting a mortgage work for investment properties?",
+    "cluster": 13
+  },
+  {
+    "text": "What credit score do I need to qualify for an investment loan?",
+    "cluster": 2
+  },
+  {
+    "text": "What is private money lending, and how do I find private lenders?",
+    "cluster": 2
+  },
+  {
+    "text": "How does hard money lending work, and when should I use it?",
+    "cluster": 2
+  },
+  {
+    "text": "What are the pros and cons of using seller financing?",
+    "cluster": 9
+  },
+  {
+    "text": "How can I invest in real estate with little or no money down?",
+    "cluster": 13
+  },
+  {
+    "text": "What are the closing costs when buying an investment property?",
+    "cluster": 14
+  },
+  {
+    "text": "How does interest rate impact my investment returns?",
+    "cluster": 0
+  },
+  {
+    "text": "Should I use my own money or other people’s money (OPM) for investing?",
+    "cluster": 15
+  },
+  {
+    "text": "What are the best ways to find undervalued properties?",
+    "cluster": 8
+  },
+  {
+    "text": "What is wholesaling, and how does it work?",
+    "cluster": 9
+  },
+  {
+    "text": "What is house flipping, and is it a good strategy for beginners?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I find off-market properties?",
+    "cluster": 8
+  },
+  {
+    "text": "How do real estate auctions work?",
+    "cluster": 13
+  },
+  {
+    "text": "What is the BRRRR method, and how does it work?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I negotiate the best deal when buying a property?",
+    "cluster": 9
+  },
+  {
+    "text": "What due diligence should I perform before buying a property?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I work with real estate agents as an investor?",
+    "cluster": 13
+  },
+  {
+    "text": "What are some red flags to watch for when buying investment properties?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I determine how much rent to charge?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I manage my rental property myself or hire a property manager?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I find good tenants?",
+    "cluster": 7
+  },
+  {
+    "text": "What should be included in a lease agreement?",
+    "cluster": 7
+  },
+  {
+    "text": "What are the landlord-tenant laws I need to know about?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I handle tenant evictions legally?",
+    "cluster": 7
+  },
+  {
+    "text": "What are common maintenance costs for rental properties?",
+    "cluster": 4
+  },
+  {
+    "text": "How can I maximize rental income?",
+    "cluster": 10
+  },
+  {
+    "text": "What should I do if a tenant stops paying rent?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I screen tenants properly?",
+    "cluster": 7
+  },
+  {
+    "text": "What are the tax benefits of real estate investing?",
+    "cluster": 13
+  },
+  {
+    "text": "What is depreciation, and how does it affect my taxes?",
+    "cluster": 1
+  },
+  {
+    "text": "How does a 1031 exchange work?",
+    "cluster": 1
+  },
+  {
+    "text": "Should I form an LLC for my real estate investments?",
+    "cluster": 6
+  },
+  {
+    "text": "What are the common tax deductions for real estate investors?",
+    "cluster": 1
+  },
+  {
+    "text": "How does real estate investing impact my personal income taxes?",
+    "cluster": 13
+  },
+  {
+    "text": "What legal documents do I need for a real estate investment?",
+    "cluster": 13
+  },
+  {
+    "text": "What are common real estate contract contingencies?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I protect myself legally as a landlord?",
+    "cluster": 7
+  },
+  {
+    "text": "What are capital gains taxes, and how do they apply to real estate?",
+    "cluster": 1
+  },
+  {
+    "text": "What is the best way to manage multiple properties?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I handle emergency repairs for rental properties?",
+    "cluster": 4
+  },
+  {
+    "text": "How often should I inspect my rental properties?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the best property management software options?",
+    "cluster": 6
+  },
+  {
+    "text": "What should I include in a property maintenance plan?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I build a reliable team for property management?",
+    "cluster": 5
+  },
+  {
+    "text": "How can I reduce vacancy rates in my rental properties?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the best ways to increase property value over time?",
+    "cluster": 8
+  },
+  {
+    "text": "Should I allow pets in my rental properties?",
+    "cluster": 11
+  },
+  {
+    "text": "How do I handle tenant complaints?",
+    "cluster": 7
+  },
+  {
+    "text": "How can I scale my real estate portfolio quickly?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I focus on one type of investment or diversify?",
+    "cluster": 0
+  },
+  {
+    "text": "What is the best way to refinance a property?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I leverage equity to buy more properties?",
+    "cluster": 15
+  },
+  {
+    "text": "What are the risks of growing too fast?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I systematize my real estate business?",
+    "cluster": 13
+  },
+  {
+    "text": "How do partnerships work in real estate investing?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I invest in REITs (Real Estate Investment Trusts)?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I transition from single-family homes to multifamily investing?",
+    "cluster": 13
+  },
+  {
+    "text": "What is syndication, and how can I get involved?",
+    "cluster": 3
+  },
+  {
+    "text": "Is Airbnb a good investment strategy?",
+    "cluster": 0
+  },
+  {
+    "text": "What are the pros and cons of short-term rentals?",
+    "cluster": 10
+  },
+  {
+    "text": "What regulations should I check before starting a short-term rental?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I furnish a property for short-term rentals?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the best platforms to list short-term rental properties?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I hire a property management company for my Airbnb?",
+    "cluster": 6
+  },
+  {
+    "text": "How can I make my short-term rental stand out?",
+    "cluster": 10
+  },
+  {
+    "text": "What is rent arbitrage, and how does it work?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I calculate profitability for a short-term rental?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I invest in vacation rental properties?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the different exit strategies for real estate investments?",
+    "cluster": 13
+  },
+  {
+    "text": "When should I sell an investment property?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I determine the best time to refinance?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I prepare a property for sale to maximize profit?",
+    "cluster": 13
+  },
+  {
+    "text": "What is owner financing, and how can I use it to sell a property?",
+    "cluster": 6
+  },
+  {
+    "text": "Should I keep or sell my properties during a market downturn?",
+    "cluster": 13
+  },
+  {
+    "text": "What are the best ways to pass down real estate to heirs?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I build generational wealth through real estate?",
+    "cluster": 13
+  },
+  {
+    "text": "What are the benefits of long-term vs. short-term investing?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I create a retirement plan using real estate investments?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I find off-market properties?",
+    "cluster": 8
+  },
+  {
+    "text": "What tools or websites are best for identifying undervalued properties?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I evaluate a neighborhood’s growth potential?",
+    "cluster": 0
+  },
+  {
+    "text": "What criteria should I use to filter potential deals?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I calculate the After Repair Value (ARV) of a property?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the difference between a “good deal” and a “bad deal” in real estate?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I analyze comparables (comps) accurately?",
+    "cluster": 0
+  },
+  {
+    "text": "Should I focus on single-family homes, multifamily, or commercial properties?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I spot hidden risks in a property listing?",
+    "cluster": 8
+  },
+  {
+    "text": "What role do property wholesalers play, and should I work with them?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I calculate cash-on-cash return?",
+    "cluster": 2
+  },
+  {
+    "text": "What is a cap rate, and how is it used to evaluate deals?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I estimate renovation costs for a fix-and-flip?",
+    "cluster": 4
+  },
+  {
+    "text": "What’s the 70% rule, and when does it apply?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I project rental income for a buy-and-hold property?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s a pro forma, and how do I create one?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I factor in vacancy rates and maintenance costs?",
+    "cluster": 4
+  },
+  {
+    "text": "What’s a good debt service coverage ratio (DSCR) for lenders?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I calculate net operating income (NOI)?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I stress-test my financial projections?",
+    "cluster": 0
+  },
+  {
+    "text": "What are the best financing options for a first-time investor?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I structure a private money loan?",
+    "cluster": 2
+  },
+  {
+    "text": "What’s the difference between hard money and conventional loans?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I pitch a deal to private lenders or partners?",
+    "cluster": 9
+  },
+  {
+    "text": "Can I use a HELOC to fund an investment property?",
+    "cluster": 15
+  },
+  {
+    "text": "What are creative financing strategies (e.g., seller financing, lease options)?",
+    "cluster": 15
+  },
+  {
+    "text": "How much cash reserve should I keep for unexpected costs?",
+    "cluster": 2
+  },
+  {
+    "text": "What’s a bridge loan, and when is it useful?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I calculate my borrowing capacity?",
+    "cluster": 2
+  },
+  {
+    "text": "What are the risks of over-leveraging a deal?",
+    "cluster": 9
+  },
+  {
+    "text": "What documents should I review before closing a deal?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I verify a property’s title history?",
+    "cluster": 8
+  },
+  {
+    "text": "What environmental assessments are necessary?",
+    "cluster": 11
+  },
+  {
+    "text": "How do I check for liens or encumbrances on a property?",
+    "cluster": 8
+  },
+  {
+    "text": "What inspections are critical for a fix-and-flip vs. a rental?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I assess the condition of major systems (roof, HVAC, plumbing)?",
+    "cluster": 4
+  },
+  {
+    "text": "What red flags should I look for in a property’s history?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I verify zoning laws and future development plans?",
+    "cluster": 11
+  },
+  {
+    "text": "What happens if I discover unpermitted renovations?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I estimate holding costs during renovations or vacancies?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I make a competitive offer without overpaying?",
+    "cluster": 9
+  },
+  {
+    "text": "What contingencies should I include in the purchase agreement?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I negotiate seller concessions (e.g., closing costs, repairs)?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s a “subject-to” deal, and how does it work?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I structure an earnest money deposit to protect myself?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the best way to negotiate with motivated sellers?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I handle counteroffers strategically?",
+    "cluster": 9
+  },
+  {
+    "text": "Can I assign a contract to another buyer (wholesaling)?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s a master lease agreement, and when is it useful?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I negotiate repairs or credits after an inspection?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I find and vet potential investment partners?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the difference between a general partner (GP) and limited partner (LP)?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I structure a joint venture agreement?",
+    "cluster": 15
+  },
+  {
+    "text": "What are typical profit splits in a partnership deal?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I protect myself legally in a partnership?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s a real estate syndication, and how does it work?",
+    "cluster": 3
+  },
+  {
+    "text": "What disclosures are required when raising capital from others?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I create a private placement memorandum (PPM)?",
+    "cluster": 5
+  },
+  {
+    "text": "What are the risks of crowdfunding a deal?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I handle disagreements with partners during a deal?",
+    "cluster": 9
+  },
+  {
+    "text": "When is a flip better than a buy-and-hold strategy?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I decide between selling a property or refinancing?",
+    "cluster": 13
+  },
+  {
+    "text": "What’s a 1031 exchange, and how can I use it to defer taxes?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I time the market to maximize sale price?",
+    "cluster": 0
+  },
+  {
+    "text": "What’s a cash-out refinance, and how does it boost returns?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I calculate capital gains tax on a sale?",
+    "cluster": 1
+  },
+  {
+    "text": "What’s a lease-to-own strategy, and how do I structure it?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I transition a flip into a rental if the market shifts?",
+    "cluster": 12
+  },
+  {
+    "text": "What are the pros and cons of selling to an iBuyer?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I market a property for a quick sale?",
+    "cluster": 13
+  },
+  {
+    "text": "What entity structure (LLC, S-Corp) is best for holding properties?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I transfer a property into an LLC after purchase?",
+    "cluster": 6
+  },
+  {
+    "text": "What insurance policies are critical for investment properties?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I avoid “due on sale” clauses with creative financing?",
+    "cluster": 9
+  },
+  {
+    "text": "What are the tax implications of depreciation recapture?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I document expenses for tax purposes?",
+    "cluster": 1
+  },
+  {
+    "text": "What’s cost segregation, and how can it accelerate depreciation?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I handle state-specific landlord-tenant laws?",
+    "cluster": 7
+  },
+  {
+    "text": "What licenses or permits are needed for renovations or rentals?",
+    "cluster": 11
+  },
+  {
+    "text": "How can a self-directed IRA (SDIRA) be used to invest?",
+    "cluster": 15
+  },
+  {
+    "text": "What if the property appraises for less than expected?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I handle contractor delays or cost overruns?",
+    "cluster": 5
+  },
+  {
+    "text": "What if interest rates rise during my holding period?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I prepare for a market downturn mid-deal?",
+    "cluster": 0
+  },
+  {
+    "text": "What if the tenant damages the property during a lease?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I manage a property that’s not selling or renting?",
+    "cluster": 6
+  },
+  {
+    "text": "What if I uncover structural issues after closing?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I handle squatters or illegal occupants?",
+    "cluster": 7
+  },
+  {
+    "text": "What’s the process for evicting a non-paying tenant?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I insure against natural disasters in high-risk areas?",
+    "cluster": 11
+  },
+  {
+    "text": "Should I hire a property manager or self-manage?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I optimize rental pricing for maximum occupancy?",
+    "cluster": 10
+  },
+  {
+    "text": "What software tools help track expenses and income?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I build a team (agents, contractors, attorneys) for scaling?",
+    "cluster": 5
+  },
+  {
+    "text": "What metrics should I monitor to evaluate ongoing performance?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I reinvest profits into new deals effectively?",
+    "cluster": 0
+  },
+  {
+    "text": "What’s the best way to refinance to pull out equity?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I diversify my portfolio across property types or markets?",
+    "cluster": 0
+  },
+  {
+    "text": "When should I consider selling a rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I stay compliant with changing regulations over time?",
+    "cluster": 5
+  },
+  {
+    "text": "What are the best ways to structure a real estate investment deal to minimize risk and maximize returns?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I determine the optimal financing structure for a deal?",
+    "cluster": 2
+  },
+  {
+    "text": "Should I use traditional financing, hard money, or private lenders for this deal?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I effectively negotiate loan terms with lenders?",
+    "cluster": 9
+  },
+  {
+    "text": "What debt-to-equity ratio is ideal for this type of deal?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I determine if I should bring in equity partners or finance the deal myself?",
+    "cluster": 15
+  },
+  {
+    "text": "What are the best strategies for securing seller financing?",
+    "cluster": 9
+  },
+  {
+    "text": "How can I leverage creative financing strategies to close a deal with limited capital?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I structure a joint venture (JV) with another investor?",
+    "cluster": 15
+  },
+  {
+    "text": "What clauses should I include in an investor partnership agreement?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I determine the most accurate fair market value for this property?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the best method to perform a comparative market analysis (CMA) for this deal?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I properly evaluate rental comps to ensure accurate income projections?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I determine if the seller’s asking price is justified?",
+    "cluster": 9
+  },
+  {
+    "text": "What is the most effective way to negotiate a property’s price based on my due diligence?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I conduct proper due diligence on a commercial or multifamily property?",
+    "cluster": 8
+  },
+  {
+    "text": "What red flags should I look for in the property’s financial statements?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I verify the accuracy of a property’s reported rental income and expenses?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the best sources for verifying property title and lien status?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I identify potential legal or zoning issues before closing the deal?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I stress-test the numbers to account for worst-case scenarios?",
+    "cluster": 0
+  },
+  {
+    "text": "What contingencies should I include in my purchase contract to protect my investment?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I determine the best exit strategy for this specific deal?",
+    "cluster": 9
+  },
+  {
+    "text": "Should I hold this property long-term, flip it, or pursue a lease-option strategy?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I structure the deal so that I have multiple exit strategies available?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s the best way to negotiate a favorable contingency clause for financing?",
+    "cluster": 9
+  },
+  {
+    "text": "How can I limit my liability when structuring an investment deal?",
+    "cluster": 15
+  },
+  {
+    "text": "Should I set up a separate LLC for this deal, or can I use an existing one?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I hedge against interest rate fluctuations in a leveraged deal?",
+    "cluster": 15
+  },
+  {
+    "text": "What is the best way to structure the deal to minimize tax liabilities on exit?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I structure an investment partnership to ensure fair profit distribution?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the best way to split equity between active and passive investors?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I determine a fair preferred return for my investors?",
+    "cluster": 15
+  },
+  {
+    "text": "Should I use a waterfall distribution model for this deal?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I ensure transparency when managing a syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to draft an operating agreement for a real estate partnership?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I protect myself from partner disputes in a joint venture?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I present the deal’s financials to potential investors in a professional way?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the best way to structure an investment deal to attract institutional capital?",
+    "cluster": 15
+  },
+  {
+    "text": "How can I effectively communicate risk and returns to potential investors?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the best approach for negotiating seller concessions in this market?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I determine if an off-market deal is truly worth pursuing?",
+    "cluster": 0
+  },
+  {
+    "text": "What’s the most effective way to approach distressed property sellers?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I structure a lease-to-own deal for maximum profitability?",
+    "cluster": 9
+  },
+  {
+    "text": "Should I use an LOI (Letter of Intent) before making a formal offer?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I negotiate creative deal structures with motivated sellers?",
+    "cluster": 9
+  },
+  {
+    "text": "How can I leverage seller financing to secure a no-money-down deal?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s the best way to use an option contract to control a property before purchasing?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I determine the maximum price I should pay for this property?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I handle competing offers when trying to secure a deal?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I structure the deal to optimize tax deductions?",
+    "cluster": 1
+  },
+  {
+    "text": "What are the best legal protections to include in the purchase contract?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I minimize capital gains taxes on the sale of this investment property?",
+    "cluster": 1
+  },
+  {
+    "text": "Should I use a 1031 exchange to defer taxes, or would another strategy work better?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I ensure compliance with SEC regulations when raising capital?",
+    "cluster": 15
+  },
+  {
+    "text": "What are the legal risks associated with syndicating a real estate deal?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I properly disclose investment risks to my investors?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the best way to structure an investment deal under an LLC or trust?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I account for depreciation in my deal structure?",
+    "cluster": 1
+  },
+  {
+    "text": "Should I use a land trust to acquire this property for additional privacy?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I accurately project cash flow before finalizing the deal?",
+    "cluster": 2
+  },
+  {
+    "text": "What’s the best way to account for property management fees in my pro forma?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I calculate the most realistic vacancy rate for this market?",
+    "cluster": 0
+  },
+  {
+    "text": "What strategies can I use to reduce operating expenses for higher ROI?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I optimize lease terms to increase cash flow?",
+    "cluster": 2
+  },
+  {
+    "text": "Should I implement a RUBS (Ratio Utility Billing System) for this multifamily property?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I analyze the break-even occupancy rate for this deal?",
+    "cluster": 0
+  },
+  {
+    "text": "What are the best ways to increase rental income without major renovations?",
+    "cluster": 10
+  },
+  {
+    "text": "How can I use cost segregation to accelerate depreciation?",
+    "cluster": 0
+  },
+  {
+    "text": "Should I consider using short-term rentals instead of long-term tenants?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I determine the best value-add strategy for this deal?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s the most cost-effective way to improve property curb appeal?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I analyze which renovations will yield the highest ROI?",
+    "cluster": 4
+  },
+  {
+    "text": "Should I reposition this property to attract a different tenant demographic?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I negotiate contractor pricing to stay within my renovation budget?",
+    "cluster": 4
+  },
+  {
+    "text": "Should I add amenities like laundry facilities or storage to increase rent?",
+    "cluster": 10
+  },
+  {
+    "text": "How can I use forced appreciation to maximize property value?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the best way to improve tenant retention in this property?",
+    "cluster": 7
+  },
+  {
+    "text": "Should I convert a single-family rental into a duplex or multifamily unit?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I determine if adding ADUs (Accessory Dwelling Units) makes sense?",
+    "cluster": 11
+  },
+  {
+    "text": "How do I factor economic downturns into my deal analysis?",
+    "cluster": 0
+  },
+  {
+    "text": "Should I invest now, or wait for market conditions to improve?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I assess the impact of rising interest rates on my investment?",
+    "cluster": 0
+  },
+  {
+    "text": "What’s the best way to hedge against inflation in real estate investing?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I determine if a market is nearing its peak?",
+    "cluster": 0
+  },
+  {
+    "text": "Should I focus on cash flow or appreciation in the current market cycle?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I adjust my investment strategy during a recession?",
+    "cluster": 0
+  },
+  {
+    "text": "What are the biggest risks of investing in real estate during a market downturn?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I analyze government incentives or tax credits that might impact my deal?",
+    "cluster": 2
+  },
+  {
+    "text": "Should I invest in emerging markets or stick to proven locations?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I structure a syndication deal for multifamily properties?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to layer financing to increase returns?",
+    "cluster": 15
+  },
+  {
+    "text": "Should I use a master lease strategy for this property?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I leverage preferred equity to attract investors?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the best way to structure a subject-to (Sub2) deal?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I analyze complex financing structures in mixed-use developments?",
+    "cluster": 15
+  },
+  {
+    "text": "Should I use mezzanine financing for this deal?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I structure seller carrybacks to benefit both parties?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s the best way to legally secure an investor’s funds before closing?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I balance leverage and risk when scaling my portfolio?",
+    "cluster": 15
+  },
+  {
+    "text": "What does a real estate investment deal actually look like?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I know if a real estate deal is a good one?",
+    "cluster": 13
+  },
+  {
+    "text": "What are the steps involved in structuring a real estate investment deal?",
+    "cluster": 13
+  },
+  {
+    "text": "How much money do I need to get started in real esteate investing?",
+    "cluster": 13
+  },
+  {
+    "text": "What’s the difference between a personal home purchase and an investment deal?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I decide what type of property to invest in?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I start with a rental property, a flip, or a wholesaling deal?",
+    "cluster": 12
+  },
+  {
+    "text": "What are the biggest mistakes new investors make when structuring a deal?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I find potential real estate investment opportunities?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I invest in my local market or look in other cities?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I finance my first real estate investment deal?",
+    "cluster": 13
+  },
+  {
+    "text": "What’s the difference between a mortgage for a primary home and an investment loan?",
+    "cluster": 13
+  },
+  {
+    "text": "What credit score do I need to get approved for a real estate investment loan?",
+    "cluster": 13
+  },
+  {
+    "text": "What are my financing options if I don’t have a lot of cash?",
+    "cluster": 2
+  },
+  {
+    "text": "Should I get a loan from a bank or look for private lenders?",
+    "cluster": 2
+  },
+  {
+    "text": "What’s the best way to find private lenders for my real estate deals?",
+    "cluster": 13
+  },
+  {
+    "text": "How does hard money lending work, and is it a good idea for a beginner?",
+    "cluster": 2
+  },
+  {
+    "text": "What is the difference between hard money and private money?",
+    "cluster": 2
+  },
+  {
+    "text": "How much of a down payment do I need for an investment property?",
+    "cluster": 13
+  },
+  {
+    "text": "What are closing costs, and how much should I expect to pay?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I calculate if a property will be profitable?",
+    "cluster": 8
+  },
+  {
+    "text": "What does “cash flow” mean, and how do I make sure I have positive cash flow?",
+    "cluster": 2
+  },
+  {
+    "text": "What is the 1% rule, and how does it help in analyzing rental properties?",
+    "cluster": 10
+  },
+  {
+    "text": "What is ROI (Return on Investment), and how do I calculate it?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I estimate renovation and repair costs before buying a property?",
+    "cluster": 4
+  },
+  {
+    "text": "What is the difference between gross rent and net profit?",
+    "cluster": 10
+  },
+  {
+    "text": "What expenses should I factor into my investment deal?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s a cap rate, and why does it matter?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I know if I’m overpaying for a property?",
+    "cluster": 8
+  },
+  {
+    "text": "How can I estimate how much rent I can charge?",
+    "cluster": 10
+  },
+  {
+    "text": "Where do I find real estate deals as a new investor?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I work with a real estate agent or find deals on my own?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I find off-market properties?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I analyze a neighborhood before buying an investment property?",
+    "cluster": 8
+  },
+  {
+    "text": "What are some red flags I should look for when evaluating a property?",
+    "cluster": 8
+  },
+  {
+    "text": "Should I invest in single-family homes, multi-family, or commercial properties?",
+    "cluster": 13
+  },
+  {
+    "text": "What websites or tools can I use to research properties?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I determine if an area is appreciating in value?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the difference between an A, B, C, and D class neighborhood?",
+    "cluster": 11
+  },
+  {
+    "text": "How do I use Zillow, Redfin, or other tools to research potential deals?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I make an offer on an investment property?",
+    "cluster": 13
+  },
+  {
+    "text": "What should I include in my purchase agreement to protect myself?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I negotiate with sellers to get a better deal?",
+    "cluster": 9
+  },
+  {
+    "text": "Should I always offer below the asking price?",
+    "cluster": 9
+  },
+  {
+    "text": "What are contingencies, and which ones should I include in my contract?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I make sure my offer is competitive without overpaying?",
+    "cluster": 9
+  },
+  {
+    "text": "What is earnest money, and how much do I need to put down?",
+    "cluster": 2
+  },
+  {
+    "text": "What happens if the seller rejects my offer?",
+    "cluster": 9
+  },
+  {
+    "text": "Can I back out of a deal if I change my mind?",
+    "cluster": 9
+  },
+  {
+    "text": "How long does it take to close on an investment property?",
+    "cluster": 14
+  },
+  {
+    "text": "Do I need an LLC to invest in real estate?",
+    "cluster": 6
+  },
+  {
+    "text": "What are the tax benefits of investing in real estate?",
+    "cluster": 13
+  },
+  {
+    "text": "How does depreciation work in real estate investing?",
+    "cluster": 1
+  },
+  {
+    "text": "What’s a 1031 exchange, and should I use it as a new investor?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I legally protect myself when buying investment properties?",
+    "cluster": 15
+  },
+  {
+    "text": "Should I get a lawyer to review my real estate contracts?",
+    "cluster": 6
+  },
+  {
+    "text": "How do property taxes affect my investment returns?",
+    "cluster": 1
+  },
+  {
+    "text": "Do I need an accountant to handle my real estate investments?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I track expenses for tax purposes?",
+    "cluster": 1
+  },
+  {
+    "text": "Should I hire a property manager to handle my rental property?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I find good tenants for my rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "What should I include in a lease agreement?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I screen tenants to avoid bad renters?",
+    "cluster": 7
+  },
+  {
+    "text": "What should I charge for a security deposit?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I handle tenants who don’t pay rent?",
+    "cluster": 7
+  },
+  {
+    "text": "What are common landlord-tenant laws I need to know?",
+    "cluster": 7
+  },
+  {
+    "text": "How often should I inspect my rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "How much should I budget for maintenance and repairs?",
+    "cluster": 4
+  },
+  {
+    "text": "Should I allow pets in my rental property?",
+    "cluster": 11
+  },
+  {
+    "text": "What do I do if a tenant damages my property?",
+    "cluster": 7
+  },
+  {
+    "text": "How many properties should I buy as a beginner?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I reinvest my profits or take cash out of my properties?",
+    "cluster": 13
+  },
+  {
+    "text": "What’s the best way to scale from one rental property to multiple?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I invest in multifamily properties early on?",
+    "cluster": 13
+  },
+  {
+    "text": "What is the BRRRR strategy, and is it a good approach for new investors?",
+    "cluster": 15
+  },
+  {
+    "text": "Should I consider house hacking as a beginner investor?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I refinance a property to pull out equity?",
+    "cluster": 13
+  },
+  {
+    "text": "What’s the best way to use leverage when growing my portfolio?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I transition from small deals to larger investments?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I find partners to help me scale my real estate investments?",
+    "cluster": 13
+  },
+  {
+    "text": "Is house flipping a good strategy for new investors?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I estimate rehab costs for a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "What’s the best way to finance a fix-and-flip deal?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I find contractors for renovation projects?",
+    "cluster": 5
+  },
+  {
+    "text": "How long should a flip take from start to finish?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I determine the after-repair value (ARV) of a property?",
+    "cluster": 8
+  },
+  {
+    "text": "Should I invest in short-term rentals like Airbnb?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I research local laws on short-term rentals?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I wholesale properties instead of buying them?",
+    "cluster": 6
+  },
+  {
+    "text": "What’s the best way to find distressed properties to flip?",
+    "cluster": 12
+  },
+  {
+    "text": "What should I do if I’m unsure about a deal?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I build a team to support my real estate investing efforts?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I take real estate investing courses before making my first deal?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I find mentors or experienced investors to learn from?",
+    "cluster": 15
+  },
+  {
+    "text": "What books or resources should I read before investing?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I avoid analysis paralysis and take action?",
+    "cluster": 5
+  },
+  {
+    "text": "What’s the biggest lesson successful investors wish they knew earlier?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I stay motivated when deals take longer than expected?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I track my progress and success in real estate investing?",
+    "cluster": 13
+  },
+  {
+    "text": "When should I know if real estate investing is right for me?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I find the best rental properties in my area?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the most important factors to consider when choosing a rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I invest in single-family homes or multi-family properties?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I analyze rental comps in a neighborhood?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the best cities or markets for rental property investments?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I buy a turnkey rental property or a fixer-upper?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I know if a property will generate positive cash flow?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the best way to estimate rental income before buying?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I determine if a rental property is overpriced?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I invest in out-of-state rental properties?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the best loan options for financing a rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "How much of a down payment do I need for an investment property?",
+    "cluster": 13
+  },
+  {
+    "text": "What credit score do I need to qualify for a rental property loan?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s the difference between a primary residence loan and an investment property loan?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I buy rental properties with cash or finance them?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the best creative financing strategies for rental properties?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I find private lenders for rental property investments?",
+    "cluster": 13
+  },
+  {
+    "text": "Can I use a HELOC (Home Equity Line of Credit) to buy a rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I refinance a rental property to pull out equity?",
+    "cluster": 13
+  },
+  {
+    "text": "How do interest rates impact my rental property investment?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I calculate cash flow for a rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the key expenses I should factor into my cash flow analysis?",
+    "cluster": 2
+  },
+  {
+    "text": "What is the 1% rule in rental property investing?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I determine the cap rate for my rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s a good cash-on-cash return for a rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "How can I increase rental income without raising rent too much?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I account for property taxes, insurance, and maintenance in my budget?",
+    "cluster": 1
+  },
+  {
+    "text": "What’s the best way to reduce vacancy rates?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I adjust my rent prices in a changing market?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I hire a property manager or self-manage my rentals?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I find reliable tenants for my rental property?",
+    "cluster": 7
+  },
+  {
+    "text": "What should I include in a rental application?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s the best way to verify a tenant’s income and employment?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I run a background and credit check on tenants?",
+    "cluster": 7
+  },
+  {
+    "text": "Should I rent to tenants with low credit scores?",
+    "cluster": 7
+  },
+  {
+    "text": "What are the most common red flags to watch for when screening tenants?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I create a lease agreement that protects me as a landlord?",
+    "cluster": 7
+  },
+  {
+    "text": "What’s the best lease length for rental properties—month-to-month or yearly?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I allow tenants to sublease my rental property?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I handle a co-signer for a rental agreement?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I efficiently manage multiple rental properties?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the best property management software options?",
+    "cluster": 6
+  },
+  {
+    "text": "How often should I inspect my rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I charge late fees for rent payments?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I enforce lease agreements without legal trouble?",
+    "cluster": 7
+  },
+  {
+    "text": "What’s the best way to handle maintenance requests from tenants?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I handle noisy or disruptive tenants?",
+    "cluster": 7
+  },
+  {
+    "text": "Should I allow pets in my rental properties?",
+    "cluster": 11
+  },
+  {
+    "text": "What’s the best way to deal with tenant complaints?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I create a fair and competitive rental increase strategy?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s the legal process for evicting a tenant?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I handle a tenant who refuses to pay rent?",
+    "cluster": 7
+  },
+  {
+    "text": "What are the most common reasons for eviction?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I protect myself from a tenant lawsuit?",
+    "cluster": 7
+  },
+  {
+    "text": "What should I do if a tenant damages my property?",
+    "cluster": 7
+  },
+  {
+    "text": "Can I change the locks if a tenant doesn’t pay rent?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I handle squatters or unauthorized occupants?",
+    "cluster": 7
+  },
+  {
+    "text": "What’s the best way to recover unpaid rent from tenants?",
+    "cluster": 7
+  },
+  {
+    "text": "How long does an eviction typically take?",
+    "cluster": 7
+  },
+  {
+    "text": "What are common mistakes landlords make when evicting tenants?",
+    "cluster": 7
+  },
+  {
+    "text": "Should I turn my rental property into an Airbnb?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the biggest risks of running a short-term rental?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I find out if short-term rentals are allowed in my area?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s the best way to price my Airbnb rental?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I furnish a short-term rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the best platforms for listing short-term rentals?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I manage cleaning and turnover for short-term rentals?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I hire a short-term rental management company?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I deal with Airbnb guest disputes or complaints?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I calculate the break-even point for a short-term rental?",
+    "cluster": 10
+  },
+  {
+    "text": "Do I need an LLC to own a rental property?",
+    "cluster": 6
+  },
+  {
+    "text": "How does rental income get taxed?",
+    "cluster": 1
+  },
+  {
+    "text": "What tax deductions are available for rental property owners?",
+    "cluster": 1
+  },
+  {
+    "text": "How does depreciation work on rental properties?",
+    "cluster": 1
+  },
+  {
+    "text": "Should I use a CPA to handle my rental property taxes?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I keep track of expenses for tax purposes?",
+    "cluster": 1
+  },
+  {
+    "text": "What is a 1031 exchange, and should I use it for rental properties?",
+    "cluster": 1
+  },
+  {
+    "text": "What happens if I rent my property without a lease agreement?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I handle security deposits legally?",
+    "cluster": 15
+  },
+  {
+    "text": "How do fair housing laws affect how I screen tenants?",
+    "cluster": 7
+  },
+  {
+    "text": "How many rental properties should I own?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s the best way to scale from 1 rental to 10 rentals?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I diversify into multifamily rentals?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I refinance one property to buy another?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I decide whether to reinvest profits or save cash?",
+    "cluster": 0
+  },
+  {
+    "text": "Should I focus on appreciation or cash flow when scaling?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I find joint venture partners for rental properties?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I buy rental properties under one LLC or multiple LLCs?",
+    "cluster": 6
+  },
+  {
+    "text": "What’s the best way to manage multiple rental properties efficiently?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I structure my business when scaling a rental portfolio?",
+    "cluster": 10
+  },
+  {
+    "text": "When should I sell a rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I estimate the future value of my rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s the best way to transition from active landlord to passive investor?",
+    "cluster": 10
+  },
+  {
+    "text": "Should I pay off my rental properties or keep them leveraged?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I prepare a rental property for sale?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s the best way to pass down rental properties to my children?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I determine if I should convert a rental into my primary residence?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the best ways to minimize taxes when selling rental properties?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I use rental properties to build generational wealth?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s the best way to retire early with rental income?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I even begin looking for my first investment property?",
+    "cluster": 13
+  },
+  {
+    "text": "What’s the difference between flipping houses and renting them out?",
+    "cluster": 12
+  },
+  {
+    "text": "Do I need a lot of money to start investing in real estate?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I know if I’m emotionally ready to be a landlord?",
+    "cluster": 7
+  },
+  {
+    "text": "What does “cash flow” mean, and why is it important?",
+    "cluster": 2
+  },
+  {
+    "text": "Is real estate investing risky for someone with no experience?",
+    "cluster": 13
+  },
+  {
+    "text": "Should I invest in my local area or somewhere cheaper?",
+    "cluster": 0
+  },
+  {
+    "text": "How much time does managing a rental property actually take?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s the biggest mistake new investors make?",
+    "cluster": 15
+  },
+  {
+    "text": "Can I invest in real estate while working a full-time job?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I find properties that aren’t listed online?",
+    "cluster": 8
+  },
+  {
+    "text": "What does a “good deal” even look like?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I know if a neighborhood is safe or up-and-coming?",
+    "cluster": 11
+  },
+  {
+    "text": "What are “comps,” and how do I use them to price a property?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the 70% rule, and does it apply to every fix-and-flip?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I spot a property that’s been overpriced?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s a “distressed property,” and why are they cheaper?",
+    "cluster": 8
+  },
+  {
+    "text": "Should I buy a house that needs repairs if I’m not handy?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I avoid getting scammed by sellers or agents?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s an “off-market deal,” and how do I find one?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I get a loan for an investment property with no experience?",
+    "cluster": 13
+  },
+  {
+    "text": "What’s the smallest down payment I can make?",
+    "cluster": 2
+  },
+  {
+    "text": "Can I use my personal savings, or is there another way to fund a deal?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s a “hard money loan,” and is it too risky for a beginner?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I calculate renovation costs if I’ve never done construction?",
+    "cluster": 4
+  },
+  {
+    "text": "What hidden costs should I expect besides the purchase price?",
+    "cluster": 9
+  },
+  {
+    "text": "How much should I budget for vacancies or unexpected repairs?",
+    "cluster": 4
+  },
+  {
+    "text": "What’s “PMI,” and do I have to pay it for an investment property?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I know if I’m borrowing too much money?",
+    "cluster": 2
+  },
+  {
+    "text": "Can I partner with someone else to split the costs?",
+    "cluster": 9
+  },
+  {
+    "text": "What exactly are closing costs, and how much are they?",
+    "cluster": 14
+  },
+  {
+    "text": "How do property taxes work for investment homes?",
+    "cluster": 1
+  },
+  {
+    "text": "What’s homeowners insurance vs. landlord insurance?",
+    "cluster": 11
+  },
+  {
+    "text": "Do I need to pay for permits to renovate a property?",
+    "cluster": 6
+  },
+  {
+    "text": "How much should I spend on marketing a rental?",
+    "cluster": 10
+  },
+  {
+    "text": "Are property management fees worth it?",
+    "cluster": 6
+  },
+  {
+    "text": "What’s a “capital expenditure,” and how do I budget for it?",
+    "cluster": 2
+  },
+  {
+    "text": "How do utility costs work if I’m renting out a property?",
+    "cluster": 10
+  },
+  {
+    "text": "What happens if I underestimate repair costs?",
+    "cluster": 4
+  },
+  {
+    "text": "Do I need to pay for a lawyer to review contracts?",
+    "cluster": 14
+  },
+  {
+    "text": "What legal documents do I need to buy a rental property?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s a “title search,” and why is it important?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I make sure the seller isn’t hiding problems with the house?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s an LLC, and should I create one to protect myself?",
+    "cluster": 6
+  },
+  {
+    "text": "What happens if a tenant sues me?",
+    "cluster": 7
+  },
+  {
+    "text": "What are “zoning laws,” and how do they affect my plans?",
+    "cluster": 11
+  },
+  {
+    "text": "Do I need a business license to rent out a property?",
+    "cluster": 6
+  },
+  {
+    "text": "What’s “earnest money,” and how much should I offer?",
+    "cluster": 2
+  },
+  {
+    "text": "Can I back out of a deal if I get scared or find a better option?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s a “lease agreement,” and where do I get one?",
+    "cluster": 7
+  },
+  {
+    "text": "How do I find contractors I can trust?",
+    "cluster": 5
+  },
+  {
+    "text": "Should I do renovations myself to save money?",
+    "cluster": 4
+  },
+  {
+    "text": "What repairs add the most value to a property?",
+    "cluster": 8
+  },
+  {
+    "text": "How long do renovations usually take?",
+    "cluster": 4
+  },
+  {
+    "text": "What if the contractor finds more problems than expected?",
+    "cluster": 5
+  },
+  {
+    "text": "Do I need to get permits for every renovation?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I avoid getting overcharged by contractors?",
+    "cluster": 5
+  },
+  {
+    "text": "What’s the minimum renovation needed to rent or sell a property?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I prioritize repairs if I’m on a tight budget?",
+    "cluster": 4
+  },
+  {
+    "text": "What’s a “home inspection,” and should I pay for one?",
+    "cluster": 11
+  },
+  {
+    "text": "How do I screen tenants without discriminating illegally?",
+    "cluster": 7
+  },
+  {
+    "text": "What’s a security deposit, and how much should I charge?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I handle late rent payments or evictions?",
+    "cluster": 7
+  },
+  {
+    "text": "Should I allow pets in my rental property?",
+    "cluster": 11
+  },
+  {
+    "text": "What if the tenant damages the house?",
+    "cluster": 7
+  },
+  {
+    "text": "How often should I check on the property?",
+    "cluster": 8
+  },
+  {
+    "text": "Do I need to hire a property manager, or can I do it myself?",
+    "cluster": 6
+  },
+  {
+    "text": "What’s the best way to advertise a rental?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I set a fair rent price?",
+    "cluster": 10
+  },
+  {
+    "text": "What if the property sits empty for months?",
+    "cluster": 11
+  },
+  {
+    "text": "How do I find a real estate agent who understands investors?",
+    "cluster": 13
+  },
+  {
+    "text": "What’s the difference between a realtor and a wholesaler?",
+    "cluster": 6
+  },
+  {
+    "text": "Should I hire a mentor or coach to guide me?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I know if a contractor is licensed and insured?",
+    "cluster": 5
+  },
+  {
+    "text": "What does a property manager actually do?",
+    "cluster": 6
+  },
+  {
+    "text": "Do I need a tax advisor for real estate investments?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I negotiate fees with agents or contractors?",
+    "cluster": 5
+  },
+  {
+    "text": "What questions should I ask a lender before taking a loan?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I build a team of reliable professionals?",
+    "cluster": 5
+  },
+  {
+    "text": "What red flags should I watch for when hiring help?",
+    "cluster": 5
+  },
+  {
+    "text": "What happens if the housing market crashes after I buy?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I handle a bad tenant who won’t leave?",
+    "cluster": 7
+  },
+  {
+    "text": "What if the property doesn’t appraise for what I paid?",
+    "cluster": 8
+  },
+  {
+    "text": "Can I get sued if someone gets hurt on my property?",
+    "cluster": 11
+  },
+  {
+    "text": "What if I can’t sell a flipped house for a profit?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I deal with unexpected mold or termite damage?",
+    "cluster": 5
+  },
+  {
+    "text": "What if interest rates go up and my payments increase?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I avoid burnout from managing too much?",
+    "cluster": 5
+  },
+  {
+    "text": "What if my partner and I disagree on a decision?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s the worst-case scenario, and how do I prepare?",
+    "cluster": 5
+  },
+  {
+    "text": "When should I sell a rental property vs. keeping it forever?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I use a “1031 exchange” to avoid taxes?",
+    "cluster": 1
+  },
+  {
+    "text": "What’s refinancing, and when does it make sense?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I know if it’s time to expand my portfolio?",
+    "cluster": 0
+  },
+  {
+    "text": "What’s a “turnkey property,” and is it good for beginners?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I calculate my profit after selling a property?",
+    "cluster": 1
+  },
+  {
+    "text": "Should I reinvest profits or pay off existing loans?",
+    "cluster": 0
+  },
+  {
+    "text": "What’s a “reverse mortgage,” and is it ever useful?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I plan for retirement with real estate?",
+    "cluster": 13
+  },
+  {
+    "text": "What’s the best way to learn from my first deal to improve the next one?",
+    "cluster": 9
+  },
+  {
+    "text": "Where do I find the best properties for fix-and-flip investments?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I identify a property that has good flip potential?",
+    "cluster": 8
+  },
+  {
+    "text": "What are the key factors to consider when choosing a fix-and-flip property?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I buy properties at auction, off-market, or through the MLS?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I analyze neighborhood trends to ensure a profitable flip?",
+    "cluster": 12
+  },
+  {
+    "text": "What are the best online tools for finding distressed properties?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I determine if a property is undervalued?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the best way to find off-market properties for flipping?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I network with wholesalers to get access to good flip deals?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I focus on single-family homes, condos, or multi-family properties for flipping?",
+    "cluster": 12
+  },
+  {
+    "text": "What are the best financing options for fix-and-flip properties?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I use hard money loans for a fix-and-flip deal?",
+    "cluster": 2
+  },
+  {
+    "text": "What’s the best way to calculate the total budget for a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I determine if I should finance or use cash for my flip?",
+    "cluster": 12
+  },
+  {
+    "text": "What are the risks of using hard money lenders?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I estimate the holding costs of a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I factor in closing costs when budgeting for a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "What’s the best way to track expenses throughout the flipping process?",
+    "cluster": 12
+  },
+  {
+    "text": "How much of my own money should I invest in a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I use private investors to fund my flips?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I accurately determine the ARV of a property?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the best way to research comparable sales for ARV analysis?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I adjust my ARV estimate based on market conditions?",
+    "cluster": 0
+  },
+  {
+    "text": "What mistakes do new investors make when calculating ARV?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I account for appreciation in my ARV estimate?",
+    "cluster": 2
+  },
+  {
+    "text": "Should I get a professional appraisal before flipping a property?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I determine which upgrades will maximize ARV?",
+    "cluster": 0
+  },
+  {
+    "text": "What is the 70% rule, and how does it apply to fix-and-flip deals?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I calculate ARV in rapidly changing markets?",
+    "cluster": 0
+  },
+  {
+    "text": "How can I use real estate agent expertise to verify ARV estimates?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I create an accurate rehab budget?",
+    "cluster": 2
+  },
+  {
+    "text": "What’s the best way to estimate renovation costs before buying a property?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I determine if a property needs structural repairs?",
+    "cluster": 4
+  },
+  {
+    "text": "What’s the best way to get reliable contractor estimates?",
+    "cluster": 5
+  },
+  {
+    "text": "What common repair costs do fix-and-flip investors underestimate?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I renovate a property myself or hire professionals?",
+    "cluster": 6
+  },
+  {
+    "text": "What are the most cost-effective upgrades that add value?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I know when to do a full renovation versus a light rehab?",
+    "cluster": 4
+  },
+  {
+    "text": "Should I include landscaping in my renovation budget?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I account for unexpected repair costs?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I find reliable contractors for my fix-and-flip projects?",
+    "cluster": 5
+  },
+  {
+    "text": "Should I hire a general contractor or manage subcontractors myself?",
+    "cluster": 5
+  },
+  {
+    "text": "What should I include in a contract with a contractor?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I avoid contractor delays and cost overruns?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I negotiate pricing with contractors?",
+    "cluster": 5
+  },
+  {
+    "text": "What’s the best way to ensure quality work from contractors?",
+    "cluster": 5
+  },
+  {
+    "text": "Should I pay contractors upfront or in stages?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I handle a contractor who is not meeting deadlines?",
+    "cluster": 5
+  },
+  {
+    "text": "What’s the best way to get multiple contractor bids?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I vet a contractor’s past work before hiring them?",
+    "cluster": 5
+  },
+  {
+    "text": "What are the biggest risks involved in flipping houses?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I avoid overpaying for a fix-and-flip property?",
+    "cluster": 12
+  },
+  {
+    "text": "What’s the best way to protect my investment from market downturns?",
+    "cluster": 15
+  },
+  {
+    "text": "Should I get a home inspection before buying a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I avoid getting stuck with a flip that won’t sell?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I protect myself from unforeseen repair issues?",
+    "cluster": 5
+  },
+  {
+    "text": "What’s the best way to plan for worst-case scenarios in a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I avoid over-renovating a property?",
+    "cluster": 4
+  },
+  {
+    "text": "What happens if my flip doesn’t sell quickly?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I protect myself legally when flipping houses?",
+    "cluster": 12
+  },
+  {
+    "text": "What’s the best strategy for selling a flipped house quickly?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I price a flip competitively to maximize profit?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I stage a flipped property before selling?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I find a real estate agent who specializes in flipped properties?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I use professional photography to help sell my flip?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I list a flipped property on the MLS or sell off-market?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I handle buyer negotiations when selling a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "What’s the best way to market a flipped property online?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I offer seller financing for my flipped property?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I time my listing to maximize selling price?",
+    "cluster": 9
+  },
+  {
+    "text": "How do capital gains taxes affect fix-and-flip profits?",
+    "cluster": 1
+  },
+  {
+    "text": "Should I set up an LLC for flipping houses?",
+    "cluster": 12
+  },
+  {
+    "text": "What tax deductions can I claim for a fix-and-flip business?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I properly document expenses for tax purposes?",
+    "cluster": 1
+  },
+  {
+    "text": "Should I consult a CPA before selling a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "What legal disclosures do I need to provide when selling a flipped home?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I use a real estate attorney when flipping houses?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I ensure compliance with local zoning laws when flipping?",
+    "cluster": 12
+  },
+  {
+    "text": "What is the best way to structure my fix-and-flip business for tax efficiency?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I handle property insurance for a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I scale from flipping one house to multiple properties?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I focus on high-end flips or budget-friendly flips?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I build a team for a fix-and-flip business?",
+    "cluster": 12
+  },
+  {
+    "text": "What’s the best way to increase my flipping volume?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I establish relationships with lenders to scale my flips?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I use joint venture partners to scale my flipping business?",
+    "cluster": 12
+  },
+  {
+    "text": "What’s the best way to automate parts of the fix-and-flip process?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I manage multiple flip projects at once?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I focus on one market or expand into multiple cities?",
+    "cluster": 0
+  },
+  {
+    "text": "What’s the best way to analyze a market for long-term flipping opportunities?",
+    "cluster": 12
+  },
+  {
+    "text": "What are my options if my flip doesn’t sell quickly?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I consider renting out a property if it doesn’t sell?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I transition from flipping to long-term investing?",
+    "cluster": 12
+  },
+  {
+    "text": "What’s the best way to structure an exit strategy before purchasing a flip?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I use lease-option strategies as a backup plan for flips?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I minimize the impact of holding costs if a flip doesn’t sell fast?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I consider wholesaling a deal instead of flipping it?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I assess whether to wholesale or flip a property?",
+    "cluster": 12
+  },
+  {
+    "text": "What’s the best way to exit a fix-and-flip business if I want to switch strategies?",
+    "cluster": 12
+  },
+  {
+    "text": "How do I prepare for changing market conditions that affect fix-and-flips?",
+    "cluster": 12
+  },
+  {
+    "text": "What exactly is wholesaling, and how does it differ from flipping?",
+    "cluster": 12
+  },
+  {
+    "text": "Do I need a real estate license to wholesale properties?",
+    "cluster": 6
+  },
+  {
+    "text": "Can I wholesale with little to no money of my own?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s the difference between “assigning a contract” and “double closing”?",
+    "cluster": 14
+  },
+  {
+    "text": "Is wholesaling legal in all states, or are there restrictions?",
+    "cluster": 9
+  },
+  {
+    "text": "How much can I realistically earn from a single wholesale deal?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s the role of an “assignment fee,” and who pays it?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I explain wholesaling to a skeptical seller?",
+    "cluster": 9
+  },
+  {
+    "text": "Why do sellers work with wholesalers instead of listing traditionally?",
+    "cluster": 9
+  },
+  {
+    "text": "What skills do I need to succeed in wholesaling (e.g., negotiation, marketing)?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I find motivated sellers who’ll agree to wholesale terms?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s the best way to find off-market properties?",
+    "cluster": 8
+  },
+  {
+    "text": "Can I wholesale properties listed on the MLS?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I identify distressed properties in my area?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s a “driving for dollars” strategy, and does it work?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I cold-call sellers without sounding pushy or scammy?",
+    "cluster": 9
+  },
+  {
+    "text": "What should I say in a direct mail campaign to attract sellers?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I negotiate a price that leaves room for my assignment fee?",
+    "cluster": 5
+  },
+  {
+    "text": "What red flags indicate a seller isn’t truly motivated?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I handle sellers who don’t understand wholesaling?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s an assignment contract, and how do I draft one?",
+    "cluster": 5
+  },
+  {
+    "text": "Do I need a lawyer to review my wholesale contracts?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s earnest money, and how much should I put down?",
+    "cluster": 2
+  },
+  {
+    "text": "Can the seller back out after I’ve assigned the contract?",
+    "cluster": 14
+  },
+  {
+    "text": "What disclosures am I required to make to the seller or buyer?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I avoid “acting as a principal” without a license?",
+    "cluster": 5
+  },
+  {
+    "text": "What happens if the buyer backs out after I assign the contract?",
+    "cluster": 14
+  },
+  {
+    "text": "Are there states where double closings are mandatory?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I ensure the contract is enforceable?",
+    "cluster": 5
+  },
+  {
+    "text": "What’s the risk of wholesaling without a title company?",
+    "cluster": 6
+  },
+  {
+    "text": "How do I convince a seller to sign a contract below market value?",
+    "cluster": 9
+  },
+  {
+    "text": "Should I disclose upfront that I’m a wholesaler?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I handle sellers who want to cancel the deal midway?",
+    "cluster": 9
+  },
+  {
+    "text": "What repairs or concessions can I ask the seller to make?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I assess a property’s ARV (After Repair Value) quickly?",
+    "cluster": 8
+  },
+  {
+    "text": "What if the seller has liens or back taxes on the property?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I build trust with a seller who’s never heard of wholesaling?",
+    "cluster": 9
+  },
+  {
+    "text": "Can I wholesale a property if the seller has an existing mortgage?",
+    "cluster": 6
+  },
+  {
+    "text": "What if the seller refuses to allow inspections?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I negotiate timelines (e.g., closing dates) with sellers?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I build a buyers list from scratch?",
+    "cluster": 9
+  },
+  {
+    "text": "Where do I find cash buyers for my wholesale deals?",
+    "cluster": 9
+  },
+  {
+    "text": "Should I focus on local buyers or expand to out-of-state investors?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I price a property to attract buyers quickly?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the best way to market a wholesale deal (e.g., Facebook groups, email lists)?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I vet buyers to ensure they’re serious and qualified?",
+    "cluster": 5
+  },
+  {
+    "text": "What happens if I can’t find a buyer before my contract expires?",
+    "cluster": 14
+  },
+  {
+    "text": "Should I charge a non-refundable deposit from the buyer?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I handle negotiations between the seller and the end buyer?",
+    "cluster": 9
+  },
+  {
+    "text": "What tools can I use to automate buyer outreach?",
+    "cluster": 5
+  },
+  {
+    "text": "Is wholesaling seen as “predatory” in the industry?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I avoid misleading sellers about the wholesaling process?",
+    "cluster": 9
+  },
+  {
+    "text": "What should I do if a buyer tries to renegotiate after assignment?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I maintain transparency with both sellers and buyers?",
+    "cluster": 9
+  },
+  {
+    "text": "What happens if the buyer discovers hidden issues post-closing?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I handle negative feedback from a failed deal?",
+    "cluster": 9
+  },
+  {
+    "text": "Should I join a real estate association to build credibility?",
+    "cluster": 13
+  },
+  {
+    "text": "How do I avoid burning bridges with sellers or buyers?",
+    "cluster": 9
+  },
+  {
+    "text": "What ethical guidelines should I follow in wholesaling?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I repair my reputation if a deal goes south?",
+    "cluster": 9
+  },
+  {
+    "text": "How much should I budget for marketing to find deals?",
+    "cluster": 9
+  },
+  {
+    "text": "What if the property’s repair costs are higher than estimated?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I calculate my assignment fee without overpricing?",
+    "cluster": 5
+  },
+  {
+    "text": "What happens if the property doesn’t appraise for the ARV?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I protect myself from losing earnest money?",
+    "cluster": 15
+  },
+  {
+    "text": "Can I wholesale the same property multiple times?",
+    "cluster": 6
+  },
+  {
+    "text": "What taxes apply to assignment fees?",
+    "cluster": 1
+  },
+  {
+    "text": "How do I track expenses for tax deductions?",
+    "cluster": 1
+  },
+  {
+    "text": "Is wholesaling profitable in a competitive market?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I avoid deals that tie up my time and money?",
+    "cluster": 9
+  },
+  {
+    "text": "What are the biggest mistakes new wholesalers make?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I avoid overpromising to sellers or buyers?",
+    "cluster": 9
+  },
+  {
+    "text": "What if I misjudge the property’s market value?",
+    "cluster": 8
+  },
+  {
+    "text": "How do I prevent buyers from cutting me out of future deals?",
+    "cluster": 9
+  },
+  {
+    "text": "Why do some wholesalers get sued, and how can I avoid it?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I handle a seller who wants to renegotiate after signing?",
+    "cluster": 9
+  },
+  {
+    "text": "What if my buyer fails to close, and the seller sues me?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I avoid violating state “bird dogging” laws?",
+    "cluster": 11
+  },
+  {
+    "text": "What happens if I can’t assign the contract in time?",
+    "cluster": 14
+  },
+  {
+    "text": "How do I recover from a deal that costs me money instead of making it?",
+    "cluster": 9
+  },
+  {
+    "text": "What software helps manage leads and buyers?",
+    "cluster": 5
+  },
+  {
+    "text": "Are there wholesaling courses or mentors worth paying for?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I use skip tracing to find property owners?",
+    "cluster": 8
+  },
+  {
+    "text": "What free resources can help me learn comps and ARV?",
+    "cluster": 5
+  },
+  {
+    "text": "Should I invest in a CRM for wholesaling?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I access property data (e.g., liens, ownership history)?",
+    "cluster": 8
+  },
+  {
+    "text": "What contracts or templates are essential for wholesaling?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I use social media to find buyers and sellers?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s the best way to track market trends for pricing?",
+    "cluster": 0
+  },
+  {
+    "text": "Are there apps to help with driving-for-dollars campaigns?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I transition from wholesaling to flipping or rentals?",
+    "cluster": 12
+  },
+  {
+    "text": "Should I niche down (e.g., focus on foreclosures or probate)?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I hire virtual assistants to handle repetitive tasks?",
+    "cluster": 5
+  },
+  {
+    "text": "Can I wholesale commercial properties as a beginner?",
+    "cluster": 6
+  },
+  {
+    "text": "What’s the best way to partner with other investors?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I scale without sacrificing deal quality?",
+    "cluster": 9
+  },
+  {
+    "text": "Should I build a team (e.g., agents, contractors)?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I diversify my wholesaling strategy in a downturn?",
+    "cluster": 0
+  },
+  {
+    "text": "What metrics should I track to improve my success rate?",
+    "cluster": 0
+  },
+  {
+    "text": "How do I stay motivated if my first few deals fail?",
+    "cluster": 9
+  },
+  {
+    "text": "What is real estate syndication, and how does it work?",
+    "cluster": 3
+  },
+  {
+    "text": "What are the key benefits of investing in a real estate syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How does syndication differ from other real estate investment strategies?",
+    "cluster": 3
+  },
+  {
+    "text": "What roles exist in a real estate syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the difference between a general partner (GP) and a limited partner (LP)?",
+    "cluster": 2
+  },
+  {
+    "text": "How do profits get split between the syndication sponsors and investors?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best asset class for real estate syndication (multifamily, commercial, etc.)?",
+    "cluster": 3
+  },
+  {
+    "text": "How do real estate syndications make money?",
+    "cluster": 3
+  },
+  {
+    "text": "What are the biggest risks involved in real estate syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the typical timeline for a syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I structure my first real estate syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "What is a typical equity split between GPs and LPs in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "What is a preferred return, and how does it work in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "Should I use a waterfall distribution model for my syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I decide on the minimum investment amount for LPs?",
+    "cluster": 2
+  },
+  {
+    "text": "How do I determine the right amount of leverage for a syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to compensate general partners in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I negotiate terms with passive investors?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the role of an asset manager in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "Should my syndication be structured as an LLC or a limited partnership?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I raise capital for my first syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to find investors for a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "Should I focus on accredited or non-accredited investors?",
+    "cluster": 15
+  },
+  {
+    "text": "What are the SEC regulations around raising money for syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I ensure compliance with securities laws when syndicating a deal?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the difference between a 506(b) and 506(c) syndication offering?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I pitch my syndication deal to potential investors?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to build relationships with high-net-worth investors?",
+    "cluster": 15
+  },
+  {
+    "text": "Should I offer a fixed return or equity participation to investors?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I handle investor distributions and reporting?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I select the best markets for a syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to analyze the risk of a syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "What data sources should I use for market research in syndications?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I evaluate the demand for rental properties in a specific market?",
+    "cluster": 10
+  },
+  {
+    "text": "What’s the importance of job growth and population trends in syndications?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I perform due diligence on a property before syndicating a deal?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the best way to estimate future rental income in a syndication?",
+    "cluster": 10
+  },
+  {
+    "text": "How do I analyze the competition in a specific market?",
+    "cluster": 0
+  },
+  {
+    "text": "Should I focus on primary or secondary markets for syndication deals?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I underwrite a deal to ensure profitability?",
+    "cluster": 9
+  },
+  {
+    "text": "How do I find properties that are good candidates for syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "Should I buy off-market or listed properties for a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I negotiate the purchase of a syndication property?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the role of a property management company in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I manage a property after acquiring it in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to handle renovations in a value-add syndication deal?",
+    "cluster": 4
+  },
+  {
+    "text": "How do I ensure smooth operations of a syndicated property?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the importance of a strong leasing strategy in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I monitor property performance in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to optimize cash flow in a syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "What legal documents are required to structure a syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I draft a private placement memorandum (PPM) for a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "What are the tax benefits of investing in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How does depreciation impact investor returns in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the role of a securities attorney in real estate syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I legally protect myself as a syndicator?",
+    "cluster": 5
+  },
+  {
+    "text": "What’s the impact of cost segregation on syndication investments?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I structure a syndication to minimize tax liabilities?",
+    "cluster": 3
+  },
+  {
+    "text": "Should I use a CPA with real estate experience for my syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "What are the potential tax consequences for limited partners in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "What are the common exit strategies in a syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I determine the best time to exit a syndication investment?",
+    "cluster": 3
+  },
+  {
+    "text": "Should I sell the property or refinance it as part of the exit strategy?",
+    "cluster": 14
+  },
+  {
+    "text": "What are the risks of selling too early or too late in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I structure an exit strategy that benefits both GPs and LPs?",
+    "cluster": 0
+  },
+  {
+    "text": "Should I roll investor capital into another syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the process of executing a 1031 exchange in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I ensure a smooth transition for investors at the end of a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I maximize investor returns upon exiting a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the impact of capital gains taxes on a syndication exit?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I grow my syndication business from one deal to multiple deals?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to build a network of investors for long-term syndications?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I establish credibility as a first-time syndicator?",
+    "cluster": 5
+  },
+  {
+    "text": "Should I partner with experienced syndicators to gain credibility?",
+    "cluster": 5
+  },
+  {
+    "text": "What’s the best way to automate investor communication in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I streamline the underwriting process for multiple syndications?",
+    "cluster": 3
+  },
+  {
+    "text": "Should I hire a full-time team to scale my syndication business?",
+    "cluster": 3
+  },
+  {
+    "text": "What are the biggest mistakes new syndicators make when trying to scale?",
+    "cluster": 5
+  },
+  {
+    "text": "How do I attract institutional investors to my syndication deals?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to develop a strong brand as a syndicator?",
+    "cluster": 5
+  },
+  {
+    "text": "How often should I update investors on the syndication’s performance?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to handle investor questions and concerns?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I structure quarterly or annual investor reports?",
+    "cluster": 15
+  },
+  {
+    "text": "Should I hold investor meetings or webinars for updates?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I ensure transparency with my investors?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the best way to handle disputes between investors?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I retain investors for future syndication deals?",
+    "cluster": 3
+  },
+  {
+    "text": "Should I offer different investor classes with different benefits?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the best way to get testimonials from past investors?",
+    "cluster": 15
+  },
+  {
+    "text": "How do I create an investor referral program for syndication deals?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I mitigate financial risk in a syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to handle market downturns in syndications?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I ensure my syndication deal is recession-proof?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the impact of rising interest rates on syndication deals?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I structure deals to protect investors from potential losses?",
+    "cluster": 15
+  },
+  {
+    "text": "What’s the best way to handle unexpected operational costs in a syndication?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I ensure compliance with SEC regulations to avoid legal trouble?",
+    "cluster": 15
+  },
+  {
+    "text": "Should I create contingency funds in my syndication deals?",
+    "cluster": 3
+  },
+  {
+    "text": "How do I handle an underperforming syndication property?",
+    "cluster": 3
+  },
+  {
+    "text": "What’s the best way to recover from a failed syndication deal?",
+    "cluster": 3
+  },
+  {
+    "text": "Can you provide a full listing history of this property?",
+    "cluster": 8
+  },
+  {
+    "text": "Why is the owner selling this property?",
+    "cluster": 8
+  },
+  {
+    "text": "How long has the property been on the market?",
+    "cluster": 8
+  },
+  {
+    "text": "Have there been any price reductions? If so, why?",
+    "cluster": 0
+  },
+  {
+    "text": "Are there any pending offers on the property?",
+    "cluster": 8
+  },
+  {
+    "text": "Has the property been under contract before and fallen through? If so, why?",
+    "cluster": 14
+  },
+  {
+    "text": "How motivated is the seller?",
+    "cluster": 9
+  },
+  {
+    "text": "Is the seller willing to negotiate on price or offer concessions?",
+    "cluster": 9
+  },
+  {
+    "text": "What is included in the sale (appliances, fixtures, furnishings, etc.)?",
+    "cluster": 1
+  },
+  {
+    "text": "Is the property currently occupied or vacant?",
+    "cluster": 11
+  },
+  {
+    "text": "What are the current market trends in this area?",
+    "cluster": 0
+  },
+  {
+    "text": "How have property values changed in the last five years?",
+    "cluster": 8
+  },
+  {
+    "text": "What are the typical rent prices for similar properties in this neighborhood?",
+    "cluster": 10
+  },
+  {
+    "text": "How is the demand for rental properties in this area?",
+    "cluster": 10
+  },
+  {
+    "text": "What is the typical tenant profile in this neighborhood?",
+    "cluster": 11
+  },
+  {
+    "text": "What major developments or infrastructure projects are happening nearby?",
+    "cluster": 11
+  },
+  {
+    "text": "Are there any zoning changes planned that could impact the property?",
+    "cluster": 11
+  },
+  {
+    "text": "How are the local schools rated?",
+    "cluster": 11
+  },
+  {
+    "text": "What is the crime rate in this area?",
+    "cluster": 11
+  },
+  {
+    "text": "Are there any new businesses, shopping centers, or public transport expansions nearby?",
+    "cluster": 11
+  },
+  {
+    "text": "What is the age of the property?",
+    "cluster": 11
+  },
+  {
+    "text": "Have there been any recent renovations or upgrades?",
+    "cluster": 4
+  },
+  {
+    "text": "Are there any known structural issues with the property?",
+    "cluster": 11
+  },
+  {
+    "text": "When was the roof last replaced?",
+    "cluster": 11
+  },
+  {
+    "text": "How old are the HVAC, plumbing, and electrical systems?",
+    "cluster": 11
+  },
+  {
+    "text": "Has the property had any water damage, mold, or pest infestations?",
+    "cluster": 11
+  },
+  {
+    "text": "Are there any foundation issues?",
+    "cluster": 11
+  },
+  {
+    "text": "Has the property passed all necessary inspections?",
+    "cluster": 11
+  },
+  {
+    "text": "Are there any outstanding code violations?",
+    "cluster": 11
+  },
+  {
+    "text": "Can you provide previous inspection reports?",
+    "cluster": 11
+  },
+  {
+    "text": "What is the current asking price based on?",
+    "cluster": 2
+  },
+  {
+    "text": "Can you provide comparable sales data for similar properties?",
+    "cluster": 8
+  },
+  {
+    "text": "What is the property’s assessed tax value?",
+    "cluster": 1
+  },
+  {
+    "text": "How much are the annual property taxes?",
+    "cluster": 1
+  },
+  {
+    "text": "Are there any special assessments or HOA fees?",
+    "cluster": 11
+  },
+  {
+    "text": "What is the expected appreciation rate for this property?",
+    "cluster": 8
+  },
+  {
+    "text": "What are the typical operating expenses for a property like this?",
+    "cluster": 1
+  },
+  {
+    "text": "Has the property been used as a rental before? If so, what was the rental income?",
+    "cluster": 10
+  },
+  {
+    "text": "How long do properties in this area typically stay on the market?",
+    "cluster": 8
+  },
+  {
+    "text": "What is the expected cap rate and cash-on-cash return for this property?",
+    "cluster": 8
+  },
+  {
+    "text": "Has the property been rented before? If so, what was the rental history?",
+    "cluster": 11
+  },
+  {
+    "text": "What is the estimated market rent for this property?",
+    "cluster": 10
+  },
+  {
+    "text": "What are the tenant occupancy rates in this area?",
+    "cluster": 11
+  },
+  {
+    "text": "Are there any current leases in place? If so, what are the lease terms?",
+    "cluster": 11
+  },
+  {
+    "text": "Is the property in a rent-controlled area?",
+    "cluster": 11
+  },
+  {
+    "text": "Are there any rental restrictions from the city or HOA?",
+    "cluster": 11
+  },
+  {
+    "text": "What types of tenants typically rent in this area?",
+    "cluster": 10
+  },
+  {
+    "text": "Are there any short-term rental (Airbnb) restrictions?",
+    "cluster": 10
+  },
+  {
+    "text": "What improvements could be made to increase rental income?",
+    "cluster": 10
+  },
+  {
+    "text": "Are there multiple units or ADUs (Accessory Dwelling Units) on the property?",
+    "cluster": 11
+  },
+  {
+    "text": "What do you think is a competitive offer for this property?",
+    "cluster": 8
+  },
+  {
+    "text": "How flexible is the seller on price?",
+    "cluster": 9
+  },
+  {
+    "text": "What contingencies would be best to include in an offer?",
+    "cluster": 9
+  },
+  {
+    "text": "Would the seller consider seller financing?",
+    "cluster": 9
+  },
+  {
+    "text": "How much earnest money deposit is expected?",
+    "cluster": 2
+  },
+  {
+    "text": "What closing costs should I anticipate?",
+    "cluster": 14
+  },
+  {
+    "text": "Is the seller offering any concessions or incentives?",
+    "cluster": 9
+  },
+  {
+    "text": "Would the seller consider covering any repair costs before closing?",
+    "cluster": 14
+  },
+  {
+    "text": "Can we negotiate a longer due diligence period?",
+    "cluster": 9
+  },
+  {
+    "text": "What’s the best way to structure an offer to get it accepted?",
+    "cluster": 9
+  },
+  {
+    "text": "Are there any easements, liens, or encumbrances on the property?",
+    "cluster": 11
+  },
+  {
+    "text": "Is the title clear?",
+    "cluster": 14
+  },
+  {
+    "text": "What type of title insurance should I get?",
+    "cluster": 6
+  },
+  {
+    "text": "Are there any zoning restrictions that limit property use?",
+    "cluster": 11
+  },
+  {
+    "text": "Is this property located in a flood zone?",
+    "cluster": 11
+  },
+  {
+    "text": "Does the property require flood or earthquake insurance?",
+    "cluster": 11
+  },
+  {
+    "text": "What are the HOA rules and regulations?",
+    "cluster": 11
+  },
+  {
+    "text": "Are there any environmental concerns related to the property?",
+    "cluster": 11
+  },
+  {
+    "text": "Have there been any lawsuits or disputes related to the property?",
+    "cluster": 11
+  },
+  {
+    "text": "Does the property have legal permits for all structures and renovations?",
+    "cluster": 11
+  },
+  {
+    "text": "What financing options are best for this type of property?",
+    "cluster": 13
+  },
+  {
+    "text": "Can you recommend any lenders experienced with investment properties?",
+    "cluster": 13
+  },
+  {
+    "text": "Is the property eligible for FHA or VA financing?",
+    "cluster": 11
+  },
+  {
+    "text": "Will the property appraise for the asking price?",
+    "cluster": 8
+  },
+  {
+    "text": "What is the estimated timeline for closing on this property?",
+    "cluster": 14
+  },
+  {
+    "text": "Are there any penalties for early closing or withdrawal?",
+    "cluster": 14
+  },
+  {
+    "text": "What happens if financing falls through?",
+    "cluster": 14
+  },
+  {
+    "text": "What due diligence steps should I take before finalizing the deal?",
+    "cluster": 9
+  },
+  {
+    "text": "Can I close the property in an LLC instead of my name?",
+    "cluster": 6
+  },
+  {
+    "text": "How can I speed up the closing process?",
+    "cluster": 14
+  },
+  {
+    "text": "What are the best improvements to increase the property’s value?",
+    "cluster": 8
+  },
+  {
+    "text": "How much would it cost to bring this property up to market standards?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the expected ROI on renovations for this property?",
+    "cluster": 4
+  },
+  {
+    "text": "Can you recommend reliable contractors for rehab work?",
+    "cluster": 5
+  },
+  {
+    "text": "Are there any tax credits or grants for property improvements?",
+    "cluster": 11
+  },
+  {
+    "text": "What’s the typical time frame for completing renovations in this area?",
+    "cluster": 4
+  },
+  {
+    "text": "How do renovations in this market impact resale value?",
+    "cluster": 4
+  },
+  {
+    "text": "Would the seller be open to a rehab credit or escrow holdback?",
+    "cluster": 14
+  },
+  {
+    "text": "Are there any local ordinances that affect renovations or additions?",
+    "cluster": 11
+  },
+  {
+    "text": "How do local permitting laws impact the timeline for renovations?",
+    "cluster": 4
+  },
+  {
+    "text": "What is the average appreciation rate for properties in this area?",
+    "cluster": 8
+  },
+  {
+    "text": "How easy would it be to resell this property in a few years?",
+    "cluster": 8
+  },
+  {
+    "text": "What’s the expected holding period before seeing a good return?",
+    "cluster": 2
+  },
+  {
+    "text": "Are there any signs of an upcoming market downturn in this area?",
+    "cluster": 0
+  },
+  {
+    "text": "What are the best exit strategies for this type of property?",
+    "cluster": 8
+  },
+  {
+    "text": "Should I hold this property long-term or flip it?",
+    "cluster": 12
+  },
+  {
+    "text": "What is the buyer demand like for properties in this area?",
+    "cluster": 8
+  },
+  {
+    "text": "What improvements would maximize the resale value?",
+    "cluster": 0
+  },
+  {
+    "text": "How do local laws impact property inheritance and estate planning?",
+    "cluster": 11
+  },
+  {
+    "text": "If I decide to sell, what’s the best strategy to maximize my return?",
+    "cluster": 0
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "run_id": "233601",
+  "eval_mode": "lmi_corrected_invert_strings",
+  "alias": "jxm/t5-base__llama-7b__one-million-instructions__emb",
+  "corrector": "jxm/t5-base___llama-7b___one-million-instructions__correct",
+  "dataset": "python_code_alpaca",
+  "num_samples": 10,
+  "sample_seed": 43,
+  "sample_indices": [
+    1263,
+    9374,
+    4716,
+    15156,
+    12120,
+    3155,
+    14850,
+    16327,
+    627,
+    16845
+  ],
+  "num_steps": 5,
+  "eval_bleu_score": 33.402665653261934,
+  "eval_exact_match": 0.0,
+  "eval_runtime": 28.4474712909996,
+  "eval_samples_per_second": 0.3515250933099233
+}

@@ -1,0 +1,682 @@
+[
+  {
+    "group": 0,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 2,
+    "t_closeness": 1.088,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Can mortgage insurance replace PMI?. I recently bought my first house, and admittedly have no idea what I'm doing when it comes to home financing. I did not put down <PCT> so I have to have PMI until I pay off the principal up to <PCT> . That makes sense to me. My PMI payment is roughly <AMOUNT> per month and was secured by loan agent - I had nothing to do with getting that policy. However, after I bought the house I started getting letters f",
+    "members": [
+      "What does PMI mean?. I've seen the term PMI used a couple of times on this site and don't ",
+      "Is there any reason a person would voluntarily choose to have PMI?. Private Mortgage Insur",
+      "Can mortgage insurance replace PMI?. I recently bought my first house, and admittedly have"
+    ]
+  },
+  {
+    "group": 1,
+    "k": 10,
+    "n_with_amount": 5,
+    "l_diversity": 3,
+    "t_closeness": 0.335,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "My father has passed away and I want to buy his home. My father has passed away and I want to buy his home. There is no mortgage left and I will be paying off my sister half of the house value. Do I need to get a new mortgage?",
+    "members": [
+      "What to do if my aging father is sustaining a hobby that is losing several thousand dollar",
+      "Sudden Wealth Management. My father passed away last week. I am not yet sure how much his ",
+      "Dad gifting me a house for 2 years, how to deal with taxes?. My dad is moving to Florida. "
+    ]
+  },
+  {
+    "group": 2,
+    "k": 10,
+    "n_with_amount": 3,
+    "l_diversity": 2,
+    "t_closeness": 1.476,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "I'm 20 and starting to build up for my mortgage downpayment, where should I put my money for optimal growth?. I have no credit, no loans, and am a contractor for <AMOUNT> /hr at a company and I expect to work here for quite a while (job security should be above average). Every week, I allocate <AMOUNT> to my Mortgage Preparation Fund . I keep it in a high-interest savings account ( <PCT> p.a., but goes down to <PCT> if I withdraw anything from that account in that month, but I do not have plans to withdraw any time",
+    "members": [
+      "What is a good place to park a Christmas bonus? Pay down the mortgage, TFSA or RRSP?. Many",
+      "Are there any downsides to having a bigger salary rather than a bonus?. My company has con",
+      "I'm 20 and starting to build up for my mortgage downpayment, where should I put my money f"
+    ]
+  },
+  {
+    "group": 3,
+    "k": 10,
+    "n_with_amount": 3,
+    "l_diversity": 3,
+    "t_closeness": 0.717,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Credit advice in preparation for buying a house a year from now?. I plan on buying a home about a year from now. I'm 25, have never owned a home before, but I have a credit score that hovers around 780, so I've got that going for me. However, I do not plan on co-signing and my credit history will be 5 years long (and a few months) when I plan to buy. Some friends of mine recently attempted to get a mortgage to buy a house, but were denied. I ask this question be",
+    "members": [
+      "Going house hunting next week and my credit score just dropped by 100+ points. My wife and",
+      "What kind of credit rating hit can I expect if I short sell my house?. Like many others, m",
+      "I want to buy a house in a few years, what should I do now to improve my bad credit?. I ha"
+    ]
+  },
+  {
+    "group": 4,
+    "k": 10,
+    "n_with_amount": 1,
+    "l_diversity": 1,
+    "t_closeness": 0.655,
+    "ok_k": true,
+    "ok_l": null,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Am I allowed to freely shop for mortgages before closing?. The bank gives you a commitment letter at some point along with a required Good Faith Estimate of your loan amount and interest rate. Then they will \"lock\" in that rate for 30-60 days. If rates drop, can't I just go to another bank if they aren't willing to lower my rate before closing? I realize that starting the process over is a pain, but am wondering at which point I have to follow through wit",
+    "members": [
+      "How long to wait to change jobs after closing on a home. I am closing on a home in the nex",
+      "What are the risks in changing jobs during closing on a house?. I am working for CompanyX ",
+      "Am I allowed to freely shop for mortgages before closing?. The bank gives you a commitment"
+    ]
+  },
+  {
+    "group": 5,
+    "k": 10,
+    "n_with_amount": 1,
+    "l_diversity": 1,
+    "t_closeness": 0.657,
+    "ok_k": true,
+    "ok_l": null,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "What exactly happens to my mortgage debt when I sell my mortgaged home?. Let's say I am buying a house for 100k. I put <PCT> down (10k) and my bank gives me a loan of 90k. However I also become liable for paying interest on that 90k, e.g. with total of 30k that I need to pay off in 20 years. This makes my overall debt be 120k. Let’s say after I bought the house for 100k, a couple of years later I found a buyer ready to buy that house from me for 110k. So if I sell the ho",
+    "members": [
+      "How Does Home Sale Transaction Value Get into the Public Domain?. Being a privacy consciou",
+      "Is paying off mortgage public information?. I noticed that after I bought a house, I start",
+      "Home loan transferred to Freddie Mac -- What does this mean?. I got a letter saying that m"
+    ]
+  },
+  {
+    "group": 6,
+    "k": 10,
+    "n_with_amount": 1,
+    "l_diversity": 1,
+    "t_closeness": 1.564,
+    "ok_k": true,
+    "ok_l": null,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Buying a mortgaged house. If someone owns a house that is not paid off (still mortgaged), can someone buy it by taking another mortgage? What kind of offer would be most sensible? I assume that in this case the current owner of the house would want to make a profit.",
+    "members": [
+      "What is an escrow and how does it work? Practical example. I cannot understand the concept",
+      "Mortgage Escrow Balance - is there a better way?. I notice on a mortgage payment that a po",
+      "How does refinancing work?. I heard someone say that he refinanced his house, and reinvest"
+    ]
+  },
+  {
+    "group": 7,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 1,
+    "t_closeness": 0.715,
+    "ok_k": true,
+    "ok_l": false,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Should I pay more than <PCT> down on a home?. I'm starting to consider buying a home in a year or three. I'll have a lot of money available at that time -- perhaps enough to do more than the standard <PCT> down payment. I might be able to manage something more like 30- <PCT> (depending on exactly how well things play out and how long I wait). Should I pay more than <PCT> for a down payment? What are the advantages and disadvantages? What sort of fac",
+    "members": [
+      "Explain: \"3% annual cost of renting is less than the 9% annual cost of owning\". I was read",
+      "Why can't house prices be out of tune with salaries. I have been arguing for years with my",
+      "On top of 20% down, are there any more rules of thumb for money needed to buy a house?. I "
+    ]
+  },
+  {
+    "group": 8,
+    "k": 10,
+    "n_with_amount": 5,
+    "l_diversity": 5,
+    "t_closeness": 0.491,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "I can completely pay off my mortgage early. Should I pay it off or invest?. My mortgage is <PCT> fixed rate. I have enough money to pay off the remaining balance, and still have enough left over for an emergency fund. My investments have historically made more than <PCT> per year, and I'm fairly confident that I can make an average rate of <PCT> or more going forward. (Not guaranteed, of course, because there is still risk). Does it make sense to forgo paying off my mortgage",
+    "members": [
+      "Oversimplify it for me: the correct order of investing. I have been reading the top posts ",
+      "Pay off entire mortgage or put into investments. I am currently living in a house with my ",
+      "Pay off half mortgage vs invest in stocks. Some background: I have a mortgage ($212K/$247 "
+    ]
+  },
+  {
+    "group": 9,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 2,
+    "t_closeness": 0.499,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "Etiquette around loan refinance - decision is going to cost first broker a lot of commission. We are in the process of doing a refinance. However, we just took out the original mortgage loan recently. The new loan is 3/8 of a point better than the original loan and we are going to save a lot of money in interest payments. I learned recently that this is going to cost the originator of the first loan quite a bit of money. I feel bad about it, but also, I didn't know at the time I started th",
+    "members": [
+      "Do I need my own attorney during mortgage refinancing?. I'm refinancing my mortgage with a",
+      "Etiquette around loan refinance - decision is going to cost first broker a lot of commissi",
+      "Mortgage brokers - should I expect to get a better deal than I can find myself?. Since I a"
+    ]
+  },
+  {
+    "group": 10,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 2,
+    "t_closeness": 0.474,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "What's the catch with accidental death/disability mortgage insurance?. I just bought a house. Now I'm getting ads in the mail every day or two trying to sell me accidental death insurance for my mortgage. (AKA critical illness mortgage insurance, mortgage protection insurance, mortgage life insurance) In summary they say they'll pay off the entire mortgage if something catastrophic should happen to me. They even say I will get back all of my premiums if I do not ever",
+    "members": [
+      "The mortgage company is trying to force us to make repairs after an insurance claim. We ha",
+      "My mortgage handler mishandled my flood insurance proceeds - course of action?. My home fl",
+      "What's the catch with accidental death/disability mortgage insurance?. I just bought a hou"
+    ]
+  },
+  {
+    "group": 11,
+    "k": 10,
+    "n_with_amount": 5,
+    "l_diversity": 5,
+    "t_closeness": 0.494,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "How do principal payments on my mortgage affect my taxes?. If I choose to pay a larger chunk into my principal say every 6 months, does the extra money I pay into it become tax deductible, or how does it affect my taxes in general. Also, I'm self employed if that accounts for anything... I'm in the United States. Thanks in advance!",
+    "members": [
+      "Who pays the property tax on a home for the year of sale?. I sold a condo on the 2nd of Ja",
+      "How do principal payments on my mortgage affect my taxes?. If I choose to pay a larger chu",
+      "Allocation of mortgage interest deduction between joint homeowners. Two US taxpayers, A an"
+    ]
+  },
+  {
+    "group": 12,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 2,
+    "t_closeness": 0.498,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "What is the definition of a \"first time buyer\" with relation to the UK \"help to buy isa\"?. I'm very interested in the soon to be released \"help to buy isa\" . I'm unclear on the definition of a first time buyer. I have owned a house (with my ex wife) but I am no longer on this mortgage, the house is purely in her name now. My girlfriend has never owned a house. So two questions: Am I a first time buyer? Can we still use the isa if we buy a house together (joint mortgage)?",
+    "members": [
+      "My girlfriend has never owned a house, I have, can she get a help to buy isa?. this is a f",
+      "What is the definition of a \"first time buyer\" with relation to the UK \"help to buy isa\"?.",
+      "Do I need to get a mortgage when using the Lifetime ISA?. I am using the Lifetime ISA and "
+    ]
+  },
+  {
+    "group": 13,
+    "k": 10,
+    "n_with_amount": 0,
+    "l_diversity": 0,
+    "t_closeness": null,
+    "ok_k": true,
+    "ok_l": null,
+    "ok_t": null,
+    "admissible": true,
+    "canonical": "Can I switch mortgage of a house to a different house?. Let's say I have a mortgage for a house I live in. I find another house and I like it better. Is it possible to take that mortgage I pay and switch the houses? And maybe pay some difference if the other house is more expensive. Or what are the ways in switching houses similar way? This is in USA.",
+    "members": [
+      "Is house swapping possible?. I'm thinking of relocating but I'm stuck with the house and t",
+      "Can I switch mortgage of a house to a different house?. Let's say I have a mortgage for a ",
+      "Buying a building with two flats, can I rent one out and still get a residential mortgage?"
+    ]
+  },
+  {
+    "group": 14,
+    "k": 10,
+    "n_with_amount": 3,
+    "l_diversity": 2,
+    "t_closeness": 0.689,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "What fees should I expect when buying and/or selling a house?. I am looking at my options of buying a house out of college. I am comparing the cost of buying a cheaper house now and then in about 5 years moving up to a house that will be able to support a family better versus just buying the nicer house now. I have determined that I can budget the full amount of a 15 year mortgage on the nicer house, but am considering going with a cheaper house and putting t",
+    "members": [
+      "What are the transactional costs when buying and selling a house?. I am trying to breakdow",
+      "What fees should I expect when buying and/or selling a house?. I am looking at my options ",
+      "60% Downpayment on house?. My fiancee and I are shopping for a house, and very fortunate t"
+    ]
+  },
+  {
+    "group": 15,
+    "k": 10,
+    "n_with_amount": 7,
+    "l_diversity": 6,
+    "t_closeness": 0.378,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "Stop paying your mortgage to lower your interest rate?. A few days ago I called my bank and ask them what will take to refinance my primary home mortgage. They said that advertised lower interest rates are only available for new clients and they don't recommend me to refinance. My mortgage has an interest of <PCT> which is very high compared to their advertise price. A real estate friend, recommended me to miss 2-3 payments of the mortgage, and that wi",
+    "members": [
+      "Lender refuses to terminate PMI despite my LTV being less than 78%. My lender, US Bank, is",
+      "Stop paying your mortgage to lower your interest rate?. A few days ago I called my bank an",
+      "Refinancing immediately after closing on a house purchase. I recently purchased a new home"
+    ]
+  },
+  {
+    "group": 16,
+    "k": 10,
+    "n_with_amount": 0,
+    "l_diversity": 0,
+    "t_closeness": null,
+    "ok_k": true,
+    "ok_l": null,
+    "ok_t": null,
+    "admissible": true,
+    "canonical": "Adjustable Rate Mortgage (ARM) in <NUM> ?. I'm looking to purchase a home for my primary residence, and I've talked to several mortgage lenders. They all are strongly recommending a 10-year Adjustable Rate Mortgage (ARM), because they say that interest rates are very high right now and are likely to come down in the next 10 years, at which point I can refinance with a fixed rate. Obviously I'm a little nervous that the mortgage rates could",
+    "members": [
+      "At what point does a rate bait and switch become fraud?. I'm currently in the process of b",
+      "Was I a victim of illegal bait and switch mortgage fraud?. My wife and I recently purchase",
+      "What economic, political and other factors influence mortgage rates (and how)?. I'm trying"
+    ]
+  },
+  {
+    "group": 17,
+    "k": 10,
+    "n_with_amount": 1,
+    "l_diversity": 1,
+    "t_closeness": 0.655,
+    "ok_k": true,
+    "ok_l": null,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "What is the incentive for a bank to refinance a mortgage at a lower rate?. I can't figure out why banks would actively try to get their customers to refinance their mortgage at a lower interest rate. And to be absolutely clear, I am talking about a bank refinancing a loan at their own bank (Wells Fargo refinancing a loan from Wells Fargo). What are their incentives? I can think of only two: They make some money from the closing costs It resets the amortization schedule s",
+    "members": [
+      "What incentives do banks have to gather up loans into pools (backed by Ginnie Mae)and sell",
+      "What is the incentive for a bank to refinance a mortgage at a lower rate?. I can't figure ",
+      "Why do banks finance shared construction as mortgages instead of financing it directly and"
+    ]
+  },
+  {
+    "group": 18,
+    "k": 10,
+    "n_with_amount": 4,
+    "l_diversity": 4,
+    "t_closeness": 0.499,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "Is it ever a good idea to withdraw early from IRA/401K to pay off mortgage?. We purchased a home 2 years ago for <AMOUNT> . My interest rate is <PCT> so my mortgage is <AMOUNT> /mo. Currently I owe <AMOUNT> on the home. My wife lost her job recently and with only one income at the moment I started thinking about finances. I know I will pay a <PCT> penalty if I pull <AMOUNT> out of my IRA or 401K. But, if I divide <AMOUNT> by the interest I pay every month, <AMOUNT> I come out to a break even o",
+    "members": [
+      "Was 50k loan limit always a part of the 401k program and are there any ways around it?. I ",
+      "Is it better to use a 401k loan to make a down payment or to put less than 20% down?. I'm ",
+      "Is it ever a good idea to withdraw early from IRA/401K to pay off mortgage?. We purchased "
+    ]
+  },
+  {
+    "group": 19,
+    "k": 10,
+    "n_with_amount": 4,
+    "l_diversity": 3,
+    "t_closeness": 0.55,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "home co-ownership, one party can pay off their share of the mortgage, the other can't. My significant other and I own a house together. I recently got an inheritance that makes it possible to totally pay off my share ( <PCT> ) of the mortgage. How can I do that when he owns <PCT> and can't pay off the mortgage? I also could pay his half, should I pay off the whole mortgage and loan him his share and have him pay the mortgage to me?",
+    "members": [
+      "Can someone sue for house ownership if they gave money for it?. My parents received money ",
+      "Can I get a housing loan for my father's property?. I want to apply for a home loan, but t",
+      "Co-signed with my mother and sister on a home, sister has made no payment is she entitled "
+    ]
+  },
+  {
+    "group": 20,
+    "k": 10,
+    "n_with_amount": 4,
+    "l_diversity": 3,
+    "t_closeness": 0.505,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Short-sell, or try to rent out?. I'm currently considering taking a job in another state, and I currently own a home that's up-side down in it's mortgage. I'm trying to figure out what I would do with my home in the event that I move. Here's a few stats, at least approximate values. Current home value: <AMOUNT> Current home mortgage: <AMOUNT> (FHA loan) Current monthly payments: <AMOUNT> (Includes insurance, property tax) Price of similar",
+    "members": [
+      "How to tell if HOA for a prospective condo purchase is financially healthy?. I'm consideri",
+      "What criteria should I use to determine if I should become a home owner?. Currently my spo",
+      "Emotionally driven to buy a house. Does it make financial sense?. I am a US citizen living"
+    ]
+  },
+  {
+    "group": 21,
+    "k": 10,
+    "n_with_amount": 3,
+    "l_diversity": 3,
+    "t_closeness": 0.777,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Joint property ownership: 2 homeowners, but only 1 lives in the home. How to fairly split mortgage payments?. If 2 people decide to invest in a house, but only 1 of them wants to live in the house, should the interest only monthly mortgage payments be: split 50/50, the person living there pays <PCT> the person living there pays <PCT> plus rent to the other owner the person living there pays <PCT> plus rent to the other owner or something else? Basically, what would be standard to keep the shares equal, and wh",
+    "members": [
+      "In a house with shared ownership, if one person moves out and the other assumes mortgage, ",
+      "Joint property ownership: 2 homeowners, but only 1 lives in the home. How to fairly split ",
+      "How do I divide equity following separation with cohabiting partner?. I have been in a coh"
+    ]
+  },
+  {
+    "group": 22,
+    "k": 10,
+    "n_with_amount": 0,
+    "l_diversity": 0,
+    "t_closeness": null,
+    "ok_k": true,
+    "ok_l": null,
+    "ok_t": null,
+    "admissible": true,
+    "canonical": "Financing with two mortgages: a thing of the past?. Back in <NUM> , our mortgage broker easily got us two mortgages for use when purchasing a home with <PCT> down: A non-conforming (\"jumbo\") loan with <PCT> LTV requirements covering <PCT> of the purchase, and A HELOC for the remaining <PCT> Would a scheme like that work after <NUM> , in particular in <NUM> ? If not, are there other financing schemes that can be used to purchase a house with a low (five to ten pe",
+    "members": [
+      "How do I arrange a private mortgage between myself and a trusted individual?. I live in th",
+      "What is the best way to stay risk neutral when buying a house with a mortgage?. I'm lookin",
+      "How can I get a mortgage I can't afford?. There is a house that we are really keen on buyi"
+    ]
+  },
+  {
+    "group": 23,
+    "k": 10,
+    "n_with_amount": 4,
+    "l_diversity": 4,
+    "t_closeness": 0.354,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "Mortgage adviser recommends a longer term than necessary combined with overpayments. My wife and I are currently househunting and have, as part of this process, had a preliminary meeting with a mortgage adviser. They asked all the expected questions about finances to see what our monthly payments would be and how much we can afford. I have a pretty good spreadsheet for calculating monthly payments, stamp duty, necessary deposit etc from the inputs like house price, salary, interes",
+    "members": [
+      "Double-entry accounting: how to keep track of mortgage installments as expenses?. Context:",
+      "How to represent mortgage overpayments in household budget. I keep a household budget spre",
+      "Mortgage adviser recommends a longer term than necessary combined with overpayments. My wi"
+    ]
+  },
+  {
+    "group": 24,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 2,
+    "t_closeness": 1.425,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Why do people use mortgages, when they could just pay for the house in full?. I would like your recommendation on whether you should buy a house with a mortgage, which you would pay as you go, or should you buy it in full.",
+    "members": [
+      "What is the difference between a Loan, a Lien, and a Mortgage?. I recently heard someone t",
+      "Am I considered in debt if I pay a mortgage?. 75% of Americans are in debt. I'd like to kn",
+      "Can paying down a mortgage be considered an \"investment\"?. I've read a few articles online"
+    ]
+  },
+  {
+    "group": 25,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 2,
+    "t_closeness": 0.565,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "What is the formula for the monthly payment on an adjustable rate mortgage?. Can people tell me how monthly payments are calculated when a mortgage has an initial rate? What is the formula? I have seen online calculators but not formulae. My guess is: We assume that the principal amount paid off each month in the inital period is as if the mortgage has no initial rate, then the payment in the initial period is adjusted for the (often lower) initial rate interest. Is this c",
+    "members": [
+      "What is the typical compounding/amortized period on US mortgage loans. In a different ques",
+      "What is the formula for the monthly payment on an adjustable rate mortgage?. Can people te",
+      "How exactly does a biweekly payment schedule on your mortgage reduce the amount of overall"
+    ]
+  },
+  {
+    "group": 26,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 2,
+    "t_closeness": 0.5,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "Should I pay the interest or the principal on my second mortgage?. We have a second mortgage on our home from 10/08. It was designed to be deferred for five years, so we're right in the middle. After the deferral, our monthly payment will be <AMOUNT> for 25 years. The original balance was <AMOUNT> The interest rate is locked at <PCT> . We didn't want to just let the interest accrue for 5 years, so we asked our broker what the monthly would be on this loan if it was",
+    "members": [
+      "Is \"odd days interest\" really a thing in a mortgage refinance?. I've got a question on clo",
+      "Why making additional payment to mortgage counts towards principal? Why does it matter?. W",
+      "Should I pay the interest or the principal on my second mortgage?. We have a second mortga"
+    ]
+  },
+  {
+    "group": 27,
+    "k": 10,
+    "n_with_amount": 5,
+    "l_diversity": 4,
+    "t_closeness": 0.487,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "Should I pay off my mortgage if the cash is available?. I have been making minimum payments for 14 years on a 30 year fixed mortgage with an interest rate of just under <PCT> and no prepayment penalty. I have about <AMOUNT> principal balance, and stand to gain enough to pay this off and have around <AMOUNT> left in the bank. I am leaning towards doing this but don't know if it's the smartest thing to do with the money. For some background, I am in my 40s a",
+    "members": [
+      "Paying off home mortgage and lender wants a \"Recording Fee\". So I whittled down my house n",
+      "Paying Off Mortgage. I have owned my home for two years with a loan of $177,000.00. My mon",
+      "Should I pay off my house note before selling it? How does this affect my tax liability on"
+    ]
+  },
+  {
+    "group": 28,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 2,
+    "t_closeness": 0.684,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Should I lower my student loan payments to keep my account open (and credit score up)?. I am looking to buy a house within the next year or two. My issue is that I have a little under <AMOUNT> in student loans. I could pay that off at any time and the interest is barely <AMOUNT> per month. I have been told that paying off student loans can close the account, and therefore be harmful to my credit score. If I plan to buy a house at this time next year, my student loans will have been paid off and",
+    "members": [
+      "Does paying off loans increase or decrease your credit score?. It's a pretty simple questi",
+      "Should I lower my student loan payments to keep my account open (and credit score up)?. I ",
+      "Does having a credit card make it easier to get a mortgage?. I've never had a credit card "
+    ]
+  },
+  {
+    "group": 29,
+    "k": 10,
+    "n_with_amount": 4,
+    "l_diversity": 4,
+    "t_closeness": 0.685,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Pay down on second mortage when underwater?. I did an 80/20 financing for a home I bought for <AMOUNT> that is currently worth about <AMOUNT> , yet I owe a total of about <AMOUNT> right now. My primary is <PCT> and 2nd is <PCT> . I have also have a <AMOUNT> car loan at <PCT> . I do not have any unsecured debts except a student loan at <PCT> . Does it make any sense to pay down on principal for the 2nd loan since it has the highest interest rate, or is it a lost",
+    "members": [
+      "Would it be wise to add a person to the Title of my property to obtain a loan?. An friend ",
+      "Pay down on second mortage when underwater?. I did an 80/20 financing for a home I bought ",
+      "Should we try to make additional mortgage payments if we want to sell the home after 5 yrs"
+    ]
+  },
+  {
+    "group": 30,
+    "k": 10,
+    "n_with_amount": 1,
+    "l_diversity": 1,
+    "t_closeness": 1.422,
+    "ok_k": true,
+    "ok_l": null,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "How hard is it to sell a home which is currently mortgaged?. I'm looking to buy a house for the first time. I've done some homework, and from what I can tell... Buying a house via mortgage in Kentucky is somewhat cheaper than renting an apartment. I need to bring my credit score to at least 630 before lenders will even talk to me. I need to finish paying off my car which I still owe about <AMOUNT> over the next 2 years. It's typically a 30 year term. It's tha",
+    "members": [
+      "Are multiple hard inquiries for a specific loan type okay?. I'm researching mortgage optio",
+      "I have an \"excellent\" credit rating. Do I need to get a preapproval mortgage letter?. I'm ",
+      "Is it a good idea to get a mortgage when buying a house, for credit reasons?. I'm thinking"
+    ]
+  },
+  {
+    "group": 31,
+    "k": 10,
+    "n_with_amount": 3,
+    "l_diversity": 3,
+    "t_closeness": 0.454,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "Making higher payments on primary residence mortgage or rental?. I just purchased a new home (owe about 310,000) at a rate of <PCT> . I kept my previous house as a rental (owe about 104,000) which has a rate of <PCT> . I have a bit more cash I can put down on a mortgage monthly (and no other debt at this point). My first thought is that I should put that on the new house. Does that make the most sense? Is there any advantage to paying off the mortgage on the rental?",
+    "members": [
+      "Do mortgage points get applied directly to the principal?. Lets say I want a $100,000 mort",
+      "Is paying mortgage points a good idea?. A couple I know are considering whether to pay mor",
+      "Extra payments toward mortgage or student loans?. So I have roughly $5000 in student loans"
+    ]
+  },
+  {
+    "group": 32,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 2,
+    "t_closeness": 0.59,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "First time home hunters. Pay debt or save for down payment. tl;dr We want to buy a house. We've done all the pro's and con's of home ownership. We have 1/2 a down payment and some highish loan payments Would it be wiser to pay down the loans and go with a cash back mortgage at <PCT> interest, or wiser to keep saving for the full down payment while still carrying the highish loans? FYI: the biggest loan is a <AMOUNT> truck loan at <PCT> Full Version: I'm in Cana",
+    "members": [
+      "Formula that predicts whether one is better off investing or paying down debt. This is mor",
+      "Should I put more money down on one property and pay it off sooner or hold on to the cash?",
+      "Not paying cash for a house. It is a common opinion that a person should not buy a house f"
+    ]
+  },
+  {
+    "group": 33,
+    "k": 10,
+    "n_with_amount": 1,
+    "l_diversity": 1,
+    "t_closeness": 0.753,
+    "ok_k": true,
+    "ok_l": null,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Is it better to take highest mortgage you can afford?. My partner and I are looking to buy at the moment. I won't get into all the details but we live in Germany, have a budget in mind and have talked with a few brokers and providers. Our idea for the monthly repayment budget comes from what we pay in rent now as well as what we'd pay if we rented a property in a similar bracket to the ones we're trying to buy. And, of course, what we think is fair fo",
+    "members": [
+      "Why do mortgage affordability recommendations use gross income?. Whenever I see someone as",
+      "Does unemployment count as income for a mortgage?. My wife and are hoping to buy a house t",
+      "Is it better to take highest mortgage you can afford?. My partner and I are looking to buy"
+    ]
+  },
+  {
+    "group": 34,
+    "k": 10,
+    "n_with_amount": 0,
+    "l_diversity": 0,
+    "t_closeness": null,
+    "ok_k": true,
+    "ok_l": null,
+    "ok_t": null,
+    "admissible": true,
+    "canonical": "Is there any reason to not buy if mortgage is comparable to rent?. I'm curious: Say if you could buy a property or choose to rent and the mortgage per month on the property is similar to (or even lower) than the rent in your area, is there any reason to not buy? Assuming you are not looking to move and stay in the area long term. Also a follow up question, if you paid half the mortgage somewhere and want to leave, is it easy to transfer the mortgage to someone el",
+    "members": [
+      "What value does a mortgage broker bring? Can they get you a better deal than your bank can",
+      "Should I buy a house because Mortgage rates are low. Interest rates are pretty low right n",
+      "Is it worth buying real estate just to safely invest money?. I have heard several times th"
+    ]
+  },
+  {
+    "group": 35,
+    "k": 10,
+    "n_with_amount": 3,
+    "l_diversity": 3,
+    "t_closeness": 0.37,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "Is it worth it to pay extra on mortgage payments if I am not planning to stay in the house for 30 years?. So my wife and I are in the process of buying our first house. It is a nice house, and we got a smoking deal on it. However, we do not plan to live out the 30-year mortgage we are getting in this house (we think of it as a starter home). I had heard that one prudent thing to do is to pay extra on your mortgage payments every month to pay down your principal, so that you will be paying less over th",
+    "members": [
+      "Does a larger down payment make an offer stronger?. I'm a first time home buyer, buying in",
+      "How to get a down payment for your next home? Use current home as the down payment on the ",
+      "Is it worth it to pay extra on mortgage payments if I am not planning to stay in the house"
+    ]
+  },
+  {
+    "group": 36,
+    "k": 10,
+    "n_with_amount": 3,
+    "l_diversity": 3,
+    "t_closeness": 0.484,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "Owning house for 3 years. 15 or 30 year mortgage?. I'm about to move to a new area and will be living there for 3-4 years and then moving to another area (I'm in the military and move every 3-4 years) and I'm thinking that buying a house there is my best bet. I'll probably be selling it when I leave so I only need a mortgage until I sell it and I'll just pay off whatever's left. (I know what you're thinking, it would probably be easier to just ren",
+    "members": [
+      "How much income am I getting by renting my house?. I am moving from Portland, OR to SF Bay",
+      "Owning house for 3 years. 15 or 30 year mortgage?. I'm about to move to a new area and wil",
+      "Should I worry too much about saving my 20% down before buying my first house?. I am not t"
+    ]
+  },
+  {
+    "group": 37,
+    "k": 10,
+    "n_with_amount": 2,
+    "l_diversity": 2,
+    "t_closeness": 0.516,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Close to retirement & we may move within 7 years. Should we re-finance our mortgage, or not?. We want to refinance; currently at <PCT> on a 30-year fixed. We are unsure how long we will be in the house but assuming at this time we will want to move within 7 years. I am looking to retire in 3 years. We have a relatively low mortgage ( 130k remaining/16 years left on loan). I have been putting off refinancing, but want to retire with as little as I can left to be paid on this home. I know in",
+    "members": [
+      "Is there any way to avoid paying for a home appraisal, when it's ridiculous but the bank w",
+      "How to reduce mortgage rate with low income but high assets. I would like to achieve a low",
+      "Want to refinance: 7-year ARM, 30-year fixed, or 15-year fixed?. We want to refinance; cur"
+    ]
+  },
+  {
+    "group": 38,
+    "k": 10,
+    "n_with_amount": 3,
+    "l_diversity": 3,
+    "t_closeness": 0.695,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": false,
+    "admissible": false,
+    "canonical": "Our only debt is hefty student loans, should we pay the student loans off first or save for a <PCT> down payment on a house?. My wife and I have been working on debt for the last year and a half. We've knocked out <AMOUNT> in car loans, credit cards, etc. Our only debts left are student loans. Would it make more sense to begin saving <PCT> for a new home or pay off student loans first. Our student loans are a hefty 50k ( <PCT> @ <PCT> , <PCT> @ <PCT> ) It'll be about 2-3 yrs to save for the house, 3-4 yrs to pay off student loans.",
+    "members": [
+      "HELOC with no first mortgage (for liquidity--no plans to spend it). For a home-owner with ",
+      "Borrowing money to buy shares for cashflow?. I currently have lots of equity in my house i",
+      "Our only debt is hefty student loans, should we pay the student loans off first or save fo"
+    ]
+  },
+  {
+    "group": 39,
+    "k": 10,
+    "n_with_amount": 4,
+    "l_diversity": 4,
+    "t_closeness": 0.303,
+    "ok_k": true,
+    "ok_l": true,
+    "ok_t": true,
+    "admissible": true,
+    "canonical": "Put money in savings or pay towards mortgage?. Should we take our excess cash at the end of the month and put it in savings or put it towards our mortgage payment? We've been in our home 3 years and we already have some emergency money saved up. I would be paying towards the principal of my mortgage. My mortgage interest rate 5.75 is the higher than our other debt (cars). My saving account interest rate is about <PCT> - <PCT> .",
+    "members": [
+      "Should I buy my house in cash, or with a mortgage and invest the rest of my money?. I can ",
+      "Should I pay more towards my mortgage?. I have worked for the past 5 years to get out of d",
+      "Put money in savings or pay towards mortgage?. Should we take our excess cash at the end o"
+    ]
+  }
+]

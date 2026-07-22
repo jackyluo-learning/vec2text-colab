@@ -1,0 +1,18 @@
+{
+  "dataset": "stackexchange",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "k_anon": 10,
+  "l": 2,
+  "t": 0.5,
+  "n": 400,
+  "n_groups": 40,
+  "mdav_min": 10,
+  "mdav_max": 10,
+  "kmeans_min": 2,
+  "kmeans_singletons": 0,
+  "kmeans_below_k": 18,
+  "l_ok": 29,
+  "l_assessable": 30,
+  "t_median": 0.5575,
+  "admissible": 19
+}

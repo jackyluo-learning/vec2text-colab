@@ -1,0 +1,85 @@
+dataset=realestate model=sentence-transformers/all-MiniLM-L6-v2 k=16 mask=False
+
+clusters=16  n=1100  min_size=33  max_size=109
+(min_size is the k-anonymity-relevant number: any cluster < your target k has too-weak anonymity)
+
+[c0] n=63  distinct_$amounts=0
+      top-terms: market, invest, focus, downturn, arv, analyze, strategy, markets, maximize, rate
+      · What improvements would maximize the resale value?
+      · How do I diversify my wholesaling strategy in a downturn?
+      · If I decide to sell, what’s the best strategy to maximize my return?
+[c1] n=54  distinct_$amounts=0
+      top-terms: tax, taxes, property, expenses, 1031, 1031 exchange, exchange, depreciation, tax purposes, purposes
+      · What are the common tax deductions for real estate investors?
+      · What tax deductions are available for rental property owners?
+      · How is property tax calculated?
+[c2] n=73  distinct_$amounts=0
+      top-terms: money, cash, does, loan, hard money, hard, mortgage, flow, cash flow, earnest money
+      · How does hard money lending work, and when should I use it?
+      · Should I use traditional financing, hard money, or private lenders for this deal?
+      · What are my financing options if I don’t have a lot of cash?
+[c3] n=73  distinct_$amounts=0
+      top-terms: syndication, syndication deal, deal, estate syndication, best, investors, real estate, real, estate, syndications
+      · How do I pitch my syndication deal to potential investors?
+      · What’s the best way to analyze the risk of a syndication deal?
+      · How does syndication differ from other real estate investment strategies?
+[c4] n=47  distinct_$amounts=0
+      top-terms: renovations, repairs, budget, renovation, costs, maintenance, property, repair costs, repair, unexpected
+      · How do I estimate renovation and repair costs before buying a property?
+      · How much should I budget for vacancies or unexpected repairs?
+      · What’s the best way to estimate renovation costs before buying a property?
+[c5] n=53  distinct_$amounts=0
+      top-terms: contractors, contractor, avoid, hire, reliable, contract, assignment, vet, syndicator, ensure
+      · What’s the best way to ensure quality work from contractors?
+      · How do I negotiate pricing with contractors?
+      · How do I find reliable contractors for my fix-and-flip projects?
+[c6] n=41  distinct_$amounts=0
+      top-terms: property, llc, hire, need, hire property, wholesale, property manager, manager, property management, management
+      · Do I need to hire a property manager, or can I do it myself?
+      · Should I hire a property management company?
+      · Should I self-manage or hire a property manager?
+[c7] n=57  distinct_$amounts=0
+      top-terms: tenant, tenants, handle, agreement, lease, lease agreement, rent, screen, landlord, screen tenants
+      · How do I handle tenant complaints?
+      · How do I deal with problem tenants?
+      · How do I handle tenant evictions legally?
+[c8] n=78  distinct_$amounts=0
+      top-terms: property, properties, market, value, market properties, determine, arv, area, best, price
+      · What’s the best way to find off-market properties?
+      · How do I find off-market properties?
+      · How do I find off-market properties?
+[c9] n=109  distinct_$amounts=0
+      top-terms: deal, seller, sellers, wholesaling, negotiate, handle, offer, buyers, best, motivated
+      · How do I negotiate with sellers to get a better deal?
+      · What’s the best way to negotiate with motivated sellers?
+      · What’s the best approach for negotiating seller concessions in this market?
+[c10] n=106  distinct_$amounts=0
+      top-terms: rental, rental property, property, rental properties, term, short term, short, properties, rent, best
+      · How do I find the best rental properties in my area?
+      · How do I efficiently manage multiple rental properties?
+      · How do I assess potential rental income for an investment?
+[c11] n=59  distinct_$amounts=0
+      top-terms: property, neighborhood, zoning, issues, local, laws, area, pets, allow pets, pets rental
+      · Are there any environmental concerns related to the property?
+      · Are there any zoning changes planned that could impact the property?
+      · Is the property in a rent-controlled area?
+[c12] n=79  distinct_$amounts=0
+      top-terms: flip, flipping, fix, fix flip, best, best way, way, flipped, flipping houses, houses
+      · What’s the best strategy for selling a flipped house quickly?
+      · What’s the best way to find off-market properties for flipping?
+      · Should I stage a flipped property before selling?
+[c13] n=108  distinct_$amounts=0
+      top-terms: real, real estate, estate, investment, investing, estate investing, property, investment property, estate investment, properties
+      · What are the different ways to finance a real estate investment?
+      · How do I know if real estate investing is right for me?
+      · How do I decide what type of property to invest in?
+[c14] n=33  distinct_$amounts=0
+      top-terms: closing, contract, happens, closing costs, costs, buyer, seller, happens buyer, double, closing process
+      · What if my buyer fails to close, and the seller sues me?
+      · Would the seller consider covering any repair costs before closing?
+      · What are the closing costs when buying an investment property?
+[c15] n=67  distinct_$amounts=0
+      top-terms: investors, way, investor, best way, best, protect, structure, investment, equity, deal
+      · What’s the best way to partner with other investors?
+      · How do I structure deals to protect investors from potential losses?
+      · How do I determine if I should bring in equity partners or finance the deal myself?

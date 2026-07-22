@@ -1,0 +1,92 @@
+{
+  "run_id": "002138",
+  "eval_mode": "lmi_corrected_invert_strings",
+  "alias": "jxm/t5-base__llama-7b__one-million-instructions__emb",
+  "corrector": "jxm/t5-base___llama-7b___one-million-instructions__correct",
+  "dataset": "python_code_alpaca",
+  "num_samples": 10,
+  "sample_seed": 42,
+  "num_steps": 5,
+  "samples": [
+    {
+      "row_id": 0,
+      "source_dataset_index": 3648,
+      "reference": "De-duplicate the given list using a dictionary in Python?",
+      "prediction": "Deduplicate a list of dictionaries in Python for one string?",
+      "exact_match": false,
+      "bleu_score": 9.425159511373677
+    },
+    {
+      "row_id": 1,
+      "source_dataset_index": 819,
+      "reference": "Write a Python program that takes a list of numbers and creates a new list of even numbers only.",
+      "prediction": "Write a Python program that takes a list of numbers and creates a new list with only even numbers.",
+      "exact_match": false,
+      "bleu_score": 78.63503941633414
+    },
+    {
+      "row_id": 2,
+      "source_dataset_index": 9012,
+      "reference": "Create a python program to calculate the grade based on a given score.",
+      "prediction": "Create a python program to calculate the average grade for a class given its parameters.",
+      "exact_match": false,
+      "bleu_score": 41.69392927528885
+    },
+    {
+      "row_id": 3,
+      "source_dataset_index": 8024,
+      "reference": "Create unit tests for a Python function that adds two numbers.",
+      "prediction": "Create a function in Python to test if two numbers are multiples of 3.",
+      "exact_match": false,
+      "bleu_score": 7.188959550044094
+    },
+    {
+      "row_id": 4,
+      "source_dataset_index": 7314,
+      "reference": "Design an API in Python to return employee details from a given ID.",
+      "prediction": "Design an API in Python to fetch the names of employees with different grades.",
+      "exact_match": false,
+      "bleu_score": 33.64932442330151
+    },
+    {
+      "row_id": 5,
+      "source_dataset_index": 4572,
+      "reference": "Create a web scraper in Python for scraping articles from a specific website. The web scraper should save the extracted text, title, and date.",
+      "prediction": "Write a Python script to scrape data from a website and store it in a database. The script should also extract the article title, author, and date of creation.",
+      "exact_match": false,
+      "bleu_score": 7.988739893685171
+    },
+    {
+      "row_id": 6,
+      "source_dataset_index": 3358,
+      "reference": "Write a Python program to find the online median of an array of numbers.",
+      "prediction": "Write a program in Python to find the median of an array of product reviews.",
+      "exact_match": false,
+      "bleu_score": 35.93041119630842
+    },
+    {
+      "row_id": 7,
+      "source_dataset_index": 17870,
+      "reference": "Construct a function in Python to calculate interest rate of a given loan amount",
+      "prediction": "Design a R program to calculate the compound interest on a given amount",
+      "exact_match": false,
+      "bleu_score": 9.30514025247622
+    },
+    {
+      "row_id": 8,
+      "source_dataset_index": 2848,
+      "reference": "Create a Python script that takes a number and a power as parameters and calculates the result.",
+      "prediction": "Create a Python script that takes two numbers as input, calculates their power and outputs the result.",
+      "exact_match": false,
+      "bleu_score": 34.80442076026084
+    },
+    {
+      "row_id": 9,
+      "source_dataset_index": 13825,
+      "reference": "Optimize a recursive Fibonacci sequence program written in Python.",
+      "prediction": "Implement a recursive recursive function for the Fibonacci sequence in Python.",
+      "exact_match": false,
+      "bleu_score": 18.52797255583095
+    }
+  ]
+}

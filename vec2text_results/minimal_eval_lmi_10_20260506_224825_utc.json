@@ -1,0 +1,36 @@
+{
+  "run_id": "20260506_224825_utc",
+  "alias": "jxm/t5-base__llama-7b__one-million-instructions__emb",
+  "dataset": "python_code_alpaca",
+  "num_samples": 10,
+  "sample_seed": 42,
+  "sample_indices": [
+    327,
+    57,
+    12,
+    379,
+    140,
+    125,
+    114,
+    71,
+    377,
+    52
+  ],
+  "available_eval_datasets": [
+    "ag_news",
+    "anthropic_toxic_prompts",
+    "arxiv",
+    "one_million_instructions",
+    "python_code_alpaca",
+    "wikibio"
+  ],
+  "eval_bleu_score": 0.5822910135904449,
+  "eval_bleu_score_sem": 0.49733676376461905,
+  "eval_exact_match": 0.0,
+  "eval_exact_match_sem": 0.0,
+  "eval_accuracy": 0.5974358974358974,
+  "eval_perplexity": 41.01077194543715,
+  "eval_loss": 3.713834762573242,
+  "eval_runtime": 4.3751,
+  "eval_samples_per_second": 2.286
+}

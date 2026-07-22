@@ -1,0 +1,92 @@
+{
+  "run_id": "233601",
+  "eval_mode": "lmi_corrected_invert_strings",
+  "alias": "jxm/t5-base__llama-7b__one-million-instructions__emb",
+  "corrector": "jxm/t5-base___llama-7b___one-million-instructions__correct",
+  "dataset": "python_code_alpaca",
+  "num_samples": 10,
+  "sample_seed": 43,
+  "num_steps": 5,
+  "samples": [
+    {
+      "row_id": 0,
+      "source_dataset_index": 1263,
+      "reference": "Create a Python script for calculating the Fibonacci sequence for the given number.",
+      "prediction": "Create a Python script for calculating the sum of the Fibonacci numbers up to a given number.",
+      "exact_match": false,
+      "bleu_score": 43.34366012758324
+    },
+    {
+      "row_id": 1,
+      "source_dataset_index": 9374,
+      "reference": "Develop a document summarization algorithm in Python that can read a long text and summarize it into a shorter version.",
+      "prediction": "Develop a Python script that analyzes a given text passage and summarizes it into a single paragraph without using any additional data structures.",
+      "exact_match": false,
+      "bleu_score": 8.968622051963912
+    },
+    {
+      "row_id": 2,
+      "source_dataset_index": 4716,
+      "reference": "Design a Python program to add two large numbers stored in an array.",
+      "prediction": "Implement a Java program to create an array of two sorted arrays with different values.",
+      "exact_match": false,
+      "bleu_score": 7.955891555490758
+    },
+    {
+      "row_id": 3,
+      "source_dataset_index": 15156,
+      "reference": "Design a Python program to calculate the sum of all prime numbers in a given range of numbers.",
+      "prediction": "Design a Java program to calculate the average of a given list of numbers from 1 to 10.",
+      "exact_match": false,
+      "bleu_score": 19.835441454182888
+    },
+    {
+      "row_id": 4,
+      "source_dataset_index": 12120,
+      "reference": "Create a function in Python that takes two strings as inputs and prints out the longer of the two strings.",
+      "prediction": "Create a function in Python that takes in two strings and prints the longest string in the uppercase.",
+      "exact_match": false,
+      "bleu_score": 35.45667800821058
+    },
+    {
+      "row_id": 5,
+      "source_dataset_index": 3155,
+      "reference": "Generate code to find the sum of all numbers in an array using Python.",
+      "prediction": "Generate code to find the sum of integers in an array using Python.",
+      "exact_match": false,
+      "bleu_score": 72.85959997974692
+    },
+    {
+      "row_id": 6,
+      "source_dataset_index": 14850,
+      "reference": "Create a web service in Django for calculating tip amount from a restaurant bill.",
+      "prediction": "Create a server in Ruby for calculating the tip and tax rate on a restaurant bill.",
+      "exact_match": false,
+      "bleu_score": 20.455163269401236
+    },
+    {
+      "row_id": 7,
+      "source_dataset_index": 16327,
+      "reference": "Design a Python program to convert text to Pig Latin",
+      "prediction": "Write a Python program to convert text to Pig Latin",
+      "exact_match": false,
+      "bleu_score": 88.01117367933934
+    },
+    {
+      "row_id": 8,
+      "source_dataset_index": 627,
+      "reference": "Create a Python class called Employee that represents an employee in an organization. The Employee class should have instance attributes for the employee’s name, job title, and job number.",
+      "prediction": "Create a Python class called Employee that includes the following attributes: name, age, salary, and department. The employee should have the following attributes: name, age, salary, and department.",
+      "exact_match": false,
+      "bleu_score": 21.520726722099173
+    },
+    {
+      "row_id": 9,
+      "source_dataset_index": 16845,
+      "reference": "Implement a real-time chat application in Python using websockets.",
+      "prediction": "Implement a live chat application using fms in Python.",
+      "exact_match": false,
+      "bleu_score": 15.619699684601276
+    }
+  ]
+}

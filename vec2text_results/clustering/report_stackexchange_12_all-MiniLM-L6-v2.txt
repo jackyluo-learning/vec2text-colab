@@ -1,0 +1,65 @@
+dataset=stackexchange model=sentence-transformers/all-MiniLM-L6-v2 k=12 mask=False
+
+clusters=12  n=200  min_size=5  max_size=28
+(min_size is the k-anonymity-relevant number: any cluster < your target k has too-weak anonymity)
+
+[c0] n=17  distinct_$amounts=3
+      top-terms: house, rates, mortgage, prices, buy, low, housing, property, reason, mae
+      · Should I buy a house because Mortgage rates are low. Interest rates are pretty low right now and a few of my friends are rushing t
+      · Why would you let your mortgage default if you can afford to keep paying it?. I was reading this Wikipedia article about the subpr
+      · What is the best way to stay risk neutral when buying a house with a mortgage?. I'm looking to buy a property. I do not want to ta
+[c1] n=19  distinct_$amounts=12
+      top-terms: property, home, house, mortgage, bank, loan, parents, paying, 100k, home mortgage
+      · What exactly happens to my mortgage debt when I sell my mortgaged home?. Let's say I am buying a house for 100k. I put 10% down (1
+      · If you buy a new home before selling the old one, what could happen from not paying the old mortgage?. I'm researching the process
+      · Can lose everything even when house is almost paid off?. I have a dumb question I've been wondering about. It doesn't apply to me;
+[c2] n=11  distinct_$amounts=3
+      top-terms: payment, 20, offer, 20 payment, make, downpayment, house, stocks, mortgage payment, know
+      · Should I pay more than 20% down on a home?. I'm starting to consider buying a home in a year or three. I'll have a lot of money av
+      · To buy a house, is a 20% down-payment required for a mortgage?. My wife and I want to buy a house. The price is well within our me
+      · On top of 20% down, are there any more rules of thumb for money needed to buy a house?. I know that 20% down on a house is a good 
+[c3] n=25  distinct_$amounts=19
+      top-terms: house, buy, rent, buy house, 000, cash, home, better, money, mortgage
+      · Invest $50,000 in cash or borrow $100,000 and get a mortgage?. I have $50,000 saved and I'm paying $760 on rent right now. All my 
+      · Should I buy my house in cash, or with a mortgage and invest the rest of my money?. I can afford to buy a house (to live in myself
+      · In general, is it financially better to buy or to rent a house?. I know this differs from country to country, from person to perso
+[c4] n=18  distinct_$amounts=19
+      top-terms: partner, house, mortgage, 50, dad, pay, property, mo, home, married
+      · home co-ownership, one party can pay off their share of the mortgage, the other can't. My significant other and I own a house toge
+      · How to handle shared mortgage payment if one person can't pay their share?. I have been struggling with figuring out how to handle
+      · Is there a way to live with and contribute to someone else's mortgage payments without the money being considered taxable rent inc
+[c5] n=28  distinct_$amounts=30
+      top-terms: mortgage, pay, rate, money, loan, savings, paying, pay mortgage, 000, fund
+      · I can completely pay off my mortgage early. Should I pay it off or invest?. My mortgage is 3.5% fixed rate. I have enough money to
+      · Should I pay off my mortgage if the cash is available?. I have been making minimum payments for 14 years on a 30 year fixed mortga
+      · Put money in savings or pay towards mortgage?. Should we take our excess cash at the end of the month and put it in savings or put
+[c6] n=14  distinct_$amounts=4
+      top-terms: mortgage, pay, house, moving, rent, money, currently, looking, month, salary
+      · Advantages of paying more of your mortgage while you know you won't continue to live there your whole life. Recently I bought a ho
+      · Is there any downside to paying off a mortage shortly before moving?. I recently purchased a house for $125k, currently the mortga
+      · Is it worth it to pay extra on mortgage payments if I am not planning to stay in the house for 30 years?. So my wife and I are in 
+[c7] n=12  distinct_$amounts=2
+      top-terms: year, 15, 30, 30 year, fixed, year fixed, 15 year, years, year mortgage, mortgage
+      · Is this comparison of a 15-year vs. a 30-year mortgage reasonable?. My wife and I are thinking about purchasing a home at some poi
+      · Owning house for 3 years. 15 or 30 year mortgage?. I'm about to move to a new area and will be living there for 3-4 years and then
+      · 15 year mortgage vs 30 year paid off in 15. I've found similar questions, but they all seem to focus on a preexisting 30 year mort
+[c8] n=18  distinct_$amounts=15
+      top-terms: mortgage, 000, year, loan, house, years, getting, student, credit, home
+      · Was this a good deal on a mortgage?. I just graduated college last year, and was looking to buy a house. Clearly I wouldn't be abl
+      · How big of a mortgage can I realistically afford?. I'm 25, and I'm in the process of closing on a $260,000 mortgage for a very nic
+      · Is this mortgage advice good, or is it hooey?. I don't know what he's saying or if it's true. If it is true, it might be worth doi
+[c9] n=20  distinct_$amounts=9
+      top-terms: mortgage, bank, banks, loan, principal, mortgages, amortization, company, does, understand
+      · Amortized Loans seem to benefit the bank more than the customer. It seems to me that a large number of mortgages are refinanced in
+      · Why do banks want you to pay off interest before principal?. When you take out a traditional mortgage the first payment you make t
+      · What is the incentive for a bank to refinance a mortgage at a lower rate?. I can't figure out why banks would actively try to get 
+[c10] n=13  distinct_$amounts=1
+      top-terms: mortgage, lender, information, asked, public, company, bank, got, agreement, documents
+      · Is paying off mortgage public information?. I noticed that after I bought a house, I started getting junk mail with my specific mo
+      · At what point does a rate bait and switch become fraud?. I'm currently in the process of buying a house. Once the price was negoti
+      · If I buy a foreclosure at courthouse auction, am I in any way responsible for debt on the property?. I'm looking into purchasing a
+[c11] n=5  distinct_$amounts=5
+      top-terms: points, points mortgage, mortgage points, mortgage, 000, 100, point, pay, dropped, year mortgage
+      · Is paying mortgage points a good idea?. A couple I know are considering whether to pay mortgage points and this got me thinking. T
+      · Should I pay points on my mortgage?. We're looking into refinancing from a 30 year mortgage at 5.5% (currently 23 years left) to a
+      · What are points on a mortgage?. What are points on a mortgage?

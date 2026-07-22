@@ -1,0 +1,73 @@
+{
+  "run_id": "004759",
+  "eval_mode": "table2_official_style_one_step_inverter",
+  "alias": "jxm/t5-base__llama-7b__one-million-instructions__emb",
+  "paper_alignment": "Table 2 / Alpaca Code Generation / LM / Ours",
+  "paper_target": {
+    "paper_table": "Table 2",
+    "paper_dataset": "Alpaca Code Generation",
+    "paper_model": "Llama-2 7B (LM)",
+    "paper_method": "Ours",
+    "bleu": 46.22,
+    "exact_match_percent": 10.5,
+    "token_f1_percent": 74.9
+  },
+  "paper_comparison": {
+    "target": {
+      "paper_table": "Table 2",
+      "paper_dataset": "Alpaca Code Generation",
+      "paper_model": "Llama-2 7B (LM)",
+      "paper_method": "Ours",
+      "bleu": 46.22,
+      "exact_match_percent": 10.5,
+      "token_f1_percent": 74.9
+    },
+    "bleu_delta": -0.4483373879160766,
+    "exact_match_percent_delta": -1.5,
+    "token_f1_percent_delta": 0.3934015400763542
+  },
+  "dataset_key": "python_code_alpaca",
+  "available_eval_datasets": [
+    "ag_news",
+    "anthropic_toxic_prompts",
+    "arxiv",
+    "one_million_instructions",
+    "python_code_alpaca",
+    "wikibio"
+  ],
+  "use_less_data": 1000,
+  "num_samples": 100,
+  "batch_size": 1,
+  "input_mode": "precomputed_frozen_embeddings",
+  "kept_frozen_embeddings": true,
+  "manual_zero_pad_compat_enabled": false,
+  "runtime_seconds": 124.79417208399991,
+  "metrics": {
+    "eval_python_code_alpaca_loss": 0.8707632422447205,
+    "eval_python_code_alpaca_accuracy": 0.92296875,
+    "eval_python_code_alpaca_pred_num_tokens": 23.029998779296875,
+    "eval_python_code_alpaca_true_num_tokens": 23.309999465942383,
+    "eval_python_code_alpaca_token_set_precision": 0.7479476745299735,
+    "eval_python_code_alpaca_token_set_recall": 0.7627141731432967,
+    "eval_python_code_alpaca_token_set_f1": 0.7529340154007635,
+    "eval_python_code_alpaca_token_set_f1_sem": 0.01897361922002906,
+    "eval_python_code_alpaca_n_ngrams_match_1": 12.63,
+    "eval_python_code_alpaca_n_ngrams_match_2": 8.18,
+    "eval_python_code_alpaca_n_ngrams_match_3": 5.74,
+    "eval_python_code_alpaca_num_true_words": 18.02,
+    "eval_python_code_alpaca_num_pred_words": 17.98,
+    "eval_python_code_alpaca_bleu_score": 45.77166261208392,
+    "eval_python_code_alpaca_bleu_score_sem": 2.8806790295821956,
+    "eval_python_code_alpaca_rouge_score": 0.736617970197949,
+    "eval_python_code_alpaca_exact_match": 0.09,
+    "eval_python_code_alpaca_exact_match_sem": 0.028762349126466143,
+    "eval_python_code_alpaca_emb_cos_sim": 0.9997991323471069,
+    "eval_python_code_alpaca_emb_cos_sim_sem": NaN,
+    "eval_python_code_alpaca_emb_top1_equal": 0.0,
+    "eval_python_code_alpaca_emb_top1_equal_sem": NaN,
+    "eval_python_code_alpaca_perplexity": 2.3887333401329807,
+    "eval_python_code_alpaca_runtime": 49.4585,
+    "eval_python_code_alpaca_samples_per_second": 2.022,
+    "eval_python_code_alpaca_steps_per_second": 2.022
+  }
+}
